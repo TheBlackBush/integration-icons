@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:sketch="http://www.bohemiancoding.com/sketch/ns" xmlns="http://www.w3.org/2000/svg" height="341px" width="341px" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 341 341"><!-- Generator: Sketch 3.4.2 (15855) - http://www.bohemiancoding.com/sketch -->
+ <title>Group</title>
+ <desc>Created with Sketch.</desc>
+ <g id="Page-1" sketch:type="MSPage" fill="none" fill-rule="evenodd">
+  <g id="landscape_white-orange_hex.eps" sketch:type="MSLayerGroup" transform="translate(-288)">
+   <g id="Group" sketch:type="MSShapeGroup">
+    <g id="Shape" transform="translate(288)">
+     <path d="m340.36 170.48c0 93.92-76.14 170.08-170.08 170.08-93.925 0-170.08-76.16-170.08-170.08-0.004-93.942 76.155-170.08 170.08-170.08 93.94 0 170.08 76.138 170.08 170.08z" fill="#DC4A26"/>
+     <path d="m255.32 279.9h-158.74c-0.944 0-1.706-0.76-1.706-1.7v-228.48l3.401 0.003v226.77h155.34l-0.01-53.29h-100.34c-0.94 0-1.7-0.76-1.7-1.7v-168.38l-41.96 0.005v212.04h132.67v-30.62h-100.35c-0.94 0-1.7-0.76-1.7-1.7v-168.38l-19.28 0.003v189.36h109.99v-7.94h-100.35c-0.94 0-1.7-0.76-1.7-1.7v-171.78h3.4v170.08h100.35c0.94 0 1.7 0.76 1.7 1.7v11.34c0 0.94-0.76 1.7-1.7 1.7h-113.39c-0.94 0-1.7-0.76-1.7-1.7v-192.76c0-0.449 0.18-0.882 0.5-1.201s0.75-0.498 1.2-0.498h22.68c0.94 0 1.7 0.761 1.7 1.701v168.38h100.35c0.94 0 1.7 0.76 1.7 1.7v34.02c0 0.94-0.76 1.7-1.7 1.7h-136.07c-0.94 0-1.7-0.76-1.7-1.7v-215.44c0-0.935 0.76-1.697 1.7-1.697h45.36c0.94 0 1.7 0.761 1.7 1.701v168.38h100.35c0.93 0 1.7 0.76 1.7 1.7v56.7c0 0.93-0.77 1.7-1.7 1.7z" fill="#fff"/>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
