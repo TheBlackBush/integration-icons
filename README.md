@@ -1,0 +1,53 @@
+# authentik integration icons
+
+One folder per guide in `authentik/website/integrations/*/*/index.mdx` (264 unique slugs), laid out like the [Home Assistant brands](https://github.com/home-assistant/brands) repo.
+
+## Layout
+
+```
+icons/<slug>/icon.<svg|png>        square icon, for light backgrounds
+icons/<slug>/dark_icon.<svg|png>   for dark backgrounds
+icons/<slug>/logo.<svg|png>        the brand's logo, in its own aspect ratio
+icons/<slug>/dark_logo.<svg|png>   for dark backgrounds
+```
+
+All four files always exist. Gaps are filled the way the Home Assistant server does it, but as copies, because a plain bucket can't fall back on its own:
+
+- `dark_icon` falls back to `icon`.
+- `logo` falls back to `icon`.
+- `dark_logo` falls back to `logo` if there is a real logo, otherwise to `dark_icon`.
+
+The `variants` column in `manifest.csv` lists which files are real rather than fallback copies.
+
+`icons/` is generated output: `fetch.py` deletes and rebuilds it on every run. Don't edit it by hand.
+
+## Image rules
+
+These follow Home Assistant's [image specification](https://github.com/home-assistant/brands#image-specification):
+
+- **Formats:** SVG or PNG only. ICO, JPG and WebP sources are converted to PNG.
+- **PNG icons:** trimmed, padded to a square and resized to 256×256.
+- **PNG logos:** trimmed and resized so the short side is 128–256px.
+- **PNG compression:** PNGs are saved compressed. They aren't interlaced, because Pillow can't write interlaced PNGs.
+- **SVG icons:** the viewBox is made square with the content centered. SVGs aren't trimmed, because that needs a renderer.
+- **Wide sources:** an icon source more than 1.25× wider than tall (such as proftpd) is also used as the logo, and the icon is a square-padded copy of it.
+- **Flagged, not fixed:** missing transparency, and rasters upscaled more than 1.5×. They appear in the `issues` column, in red in the preview, and in the `fetch.py` output. These need better source images.
+
+## Files
+
+- **`fetch.py`:** run it with `uv run fetch.py` (it pulls in Pillow). It downloads into the cache `src/raw/<slug>/{icon,dark_icon}.<ext>`, skipping anything already cached, then builds `icons/`, `manifest.csv` and `preview.html`.
+  - To fetch an icon again, delete its folder under `src/raw/`.
+  - Wrong collection matches go in `OVERRIDES`.
+- **`manual/<slug>/`:** your own `icon`, `dark_icon`, `logo` and `dark_logo` files. A manual `icon` replaces everything fetched for that slug. A manual `logo` on its own is added on top of the fetched icon. Guides that share a brand are symlinked folders, as in the Home Assistant repo (for example `ghes -> ghec`, `aws-alb -> aws`); `icons/` always gets real copies.
+- **`manifest.csv`:** for each slug, the source, the file for each role, `variants`, `issues`, original URL, license, brand guidelines URL and brand hex.
+- **`integrations.tsv`:** slug, category, name and homepage, taken from the docs.
+- **`preview.html`:** contact sheet grouped by source, showing each icon next to its logo, with a toggle between light and dark grey backgrounds.
+
+## Sources (in priority order)
+
+| Source | Count | Format | License of the collection |
+|---|---|---|---|
+| `manual/` (hand-picked, copied from `icons-temp`; wins over everything else) | 43 | mixed | none |
+| [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) (dark variants included where the collection has them) | 157 | color SVG (PNG for some) | Apache-2.0 |
+| [Simple Icons](https://simpleicons.org) | 9 | one-color SVG, filled with the brand hex | CC0-1.0 |
+| Vendor favicon (the site's `<link rel=icon>`, then `/favicon.ico`, then Google's s2 favicon service) | 56 | mixed | none, taken from the vendor directly |
