@@ -41,6 +41,7 @@ OVERRIDES = {
     "everpure-flasharray": "pure-storage", "nutanix-pc": "nutanix", "nutanix-pe": "nutanix", "cisco-fmc": "cisco", "cisco-modeling-labs": "cisco",
     "globalprotect": "palo-alto", "palo-alto-ngfw": "palo-alto", "omada-controller": "omada",
     "vmware-cloud-director": "vmware", "vmware-cloud-foundation-9": "vmware",
+    "mailcow-logs-viewer": "mailcow", "powerdns-admin": "powerdns",
 }
 # reviewed and fine despite their flagged issues: kept out of the "issues" group of index.html
 ACCEPTED = {"absorb-lms", "engomo", "meshcentral", "phpipam", "pingone"}
