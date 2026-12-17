@@ -46,6 +46,8 @@ OVERRIDES = {
 }
 # reviewed and fine despite their flagged issues: kept out of the "issues" group of index.html
 ACCEPTED = {"absorb-lms", "engomo", "meshcentral", "phpipam", "pingone"}
+# DI metadata labels these variants backwards: its "dark" one is light-coloured
+SWAPPED = {"anthropic", "linear", "opencloud", "portainer"}
 SI_CDN = "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons"
 UA = {"User-Agent": "Mozilla/5.0 (icon-fetch)"}
 
@@ -257,6 +259,8 @@ def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
     if di_hit and (di_hit in di_svg or di_hit in di_png or di_hit in OVERRIDES.values()):
         # DI "colors": "dark" = dark-coloured variant (for light bg), "light" = light-coloured (for dark bg)
         colors = di_meta.get(di_hit, {}).get("colors", {})
+        if slug in SWAPPED:
+            colors = {"dark": colors["light"], "light": colors["dark"]}
         di_hit = colors.get("dark", di_hit)
         if (dark_hit := colors.get("light")) and dark_hit != di_hit and not find(raw, "icon_dark"):
             dext = "svg" if dark_hit in di_svg else "png"
@@ -313,6 +317,10 @@ def main():
     rows = []
     for line in (ROOT / "integrations.tsv").read_text().splitlines():
         slug, cat, name, home = (line.split("\t") + [""] * 4)[:4]
+        if seen := next((r for r in rows if r["slug"] == slug), None):  # one guide slug under two categories
+            seen["category"] += f" {cat}"
+            seen["homepage"] = seen["homepage"] or home
+            continue
         row = {"slug": slug, "category": cat, "name": name, "homepage": home}
         if not find(MANUAL / slug, "icon_light"):
             try:
