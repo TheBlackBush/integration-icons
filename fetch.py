@@ -39,7 +39,11 @@ OVERRIDES = {
     "wg-easy": "wireguard", "macmon-nac": "macmon", "awx-tower": "awx", "docker-platforms": "docker",
     "proxmox-ve": "proxmox", "fleet": "fleetdm", "microsoft-saml": "microsoft",
     "everpure-flasharray": "pure-storage", "nutanix-pc": "nutanix", "nutanix-pe": "nutanix", "cisco-fmc": "cisco", "cisco-modeling-labs": "cisco",
+    "globalprotect": "palo-alto", "palo-alto-ngfw": "palo-alto", "omada-controller": "omada",
+    "vmware-cloud-director": "vmware", "vmware-cloud-foundation-9": "vmware",
 }
+# reviewed and fine despite their flagged issues: kept out of the "issues" group of index.html
+ACCEPTED = {"absorb-lms", "engomo", "meshcentral", "phpipam", "pingone"}
 SI_CDN = "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons"
 UA = {"User-Agent": "Mozilla/5.0 (icon-fetch)"}
 
@@ -300,12 +304,19 @@ def main():
         "<button onclick=\"document.body.classList.toggle('dark')\">toggle light / dark</button>",
         "<p>Each card: square icon, then logo. <span class=v>D</span> = real dark icon, "
         "<span class=v>L</span> = real logo; otherwise they fall back to the icon. "
-        "<span class=x>red</span> = quality issue (hover for details).</p>",
+        "<span class=x>red</span> = quality issue. Hover a name for its source and issues.</p>",
     ]
-    for source in ["manual", "dashboard-icons", "simple-icons", "vendor-favicon", "MISSING"]:
-        group = sorted((r for r in rows if r["source"] == source), key=lambda r: r["slug"])
-        bad = sum(1 for r in group if r.get("issues"))
-        html.append(f"<h2>{source} ({len(group)}, {bad} with issues)</h2><div class=g>")
+    def tier(r: dict) -> str:
+        real = r.get("variants", "").split()
+        if not real:
+            return "missing"
+        if r.get("issues") and r["slug"] not in ACCEPTED:
+            return "issues"
+        return "complete" if len(real) == len(ROLES) else "partial" if len(real) > 1 else "icon only"
+
+    for name in ["missing", "issues", "icon only", "partial", "complete"]:
+        group = sorted((r for r in rows if tier(r) == name), key=lambda r: r["slug"])
+        html.append(f"<h2>{name} ({len(group)})</h2><div class=g>")
         for r in group:
             img = ""
             if r.get("icon"):
@@ -313,10 +324,11 @@ def main():
                        f"<span class=d><img class=i src='icons/{r['dark_icon']}'><img class=o src='icons/{r['dark_logo']}'></span>")
             real = r.get("variants", "").split()
             marks = ("D" if "dark_icon" in real else "") + ("L" if "logo" in real else "")
-            label = f"<span class=x title='{r['issues']}'>{r['slug']}</span>" if r.get("issues") else r["slug"]
-            html.append(f"<div class=c>{img}<br>{label} <span class=v>{marks}</span></div>")
+            title = "; ".join(filter(None, [r["source"], r.get("issues"), r.get("error")]))
+            cls = " class=x" if tier(r) == "issues" else ""
+            html.append(f"<div class=c>{img}<br><span{cls} title='{title}'>{r['slug']}</span> <span class=v>{marks}</span></div>")
         html.append("</div>")
-    (ROOT / "preview.html").write_text("\n".join(html) + "</body></html>\n")
+    (ROOT / "index.html").write_text("\n".join(html) + "</body></html>\n")
 
 
 

@@ -31,17 +31,17 @@ These follow Home Assistant's [image specification](https://github.com/home-assi
 - **PNG compression:** PNGs are saved compressed. They aren't interlaced, because Pillow can't write interlaced PNGs.
 - **SVG icons:** the viewBox is made square with the content centered. SVGs aren't trimmed, because that needs a renderer.
 - **Wide sources:** an icon source more than 1.25× wider than tall (such as proftpd) is also used as the logo, and the icon is a square-padded copy of it.
-- **Flagged, not fixed:** missing transparency, and rasters upscaled more than 1.5×. They appear in the `issues` column, in red in the preview, and in the `fetch.py` output. These need better source images.
+- **Flagged, not fixed:** missing transparency, and rasters upscaled more than 1.5×. They appear in the `issues` column, in red in `index.html`, and in the `fetch.py` output. These need better source images.
 
 ## Files
 
-- **`fetch.py`:** run it with `uv run fetch.py` (it pulls in Pillow). It downloads into the cache `src/raw/<slug>/{icon,dark_icon}.<ext>`, skipping anything already cached, then builds `icons/`, `manifest.csv` and `preview.html`.
+- **`fetch.py`:** run it with `uv run fetch.py` (it pulls in Pillow). It downloads into the cache `src/raw/<slug>/{icon,dark_icon}.<ext>`, skipping anything already cached, then builds `icons/`, `manifest.csv` and `index.html`.
   - To fetch an icon again, delete its folder under `src/raw/`.
   - Wrong collection matches go in `OVERRIDES`.
 - **`manual/<slug>/`:** your own `icon`, `dark_icon`, `logo` and `dark_logo` files. A manual `icon` replaces everything fetched for that slug. A manual `logo` on its own is added on top of the fetched icon. Guides that share a brand are symlinked folders, as in the Home Assistant repo (for example `ghes -> ghec`, `aws-alb -> aws`); `icons/` always gets real copies.
 - **`manifest.csv`:** for each slug, the source, the file for each role, `variants`, `issues`, original URL, license, brand guidelines URL and brand hex.
 - **`integrations.tsv`:** slug, category, name and homepage, taken from the docs.
-- **`preview.html`:** contact sheet grouped by source, showing each icon next to its logo, with a toggle between light and dark grey backgrounds.
+- **`index.html`:** contact sheet grouped by quality (missing, issues, icon only, partial, complete), showing each icon next to its logo, with a toggle between light and dark grey backgrounds.
 
 ## Sources (in priority order)
 
