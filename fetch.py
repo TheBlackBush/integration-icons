@@ -16,6 +16,7 @@ import io
 import json
 import re
 import shutil
+import sys
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -101,6 +102,14 @@ def find(folder: Path, role: str) -> Path | None:
     return next(folder.glob(f"{role}.*"), None)
 
 
+def checkerboard(im: Image.Image) -> bool:
+    """An opaque corner of two light greys in similar amounts: a transparency grid painted into the image."""
+    corner = im.convert("RGB").crop((0, 0, min(32, im.width), min(32, im.height)))
+    top = sorted(corner.getcolors(1024) or [], reverse=True)[:2]
+    area = corner.width * corner.height
+    return len(top) == 2 and all(n >= area / 4 and min(c) >= 180 and max(c) - min(c) <= 8 for n, c in top)
+
+
 def normalize(path: Path, role: str) -> tuple[bytes, str, float, list[str]]:
     """Apply the HA rules. Returns (data, ext, aspect ratio of the source, issues)."""
     data = path.read_bytes()
@@ -112,7 +121,7 @@ def normalize(path: Path, role: str) -> tuple[bytes, str, float, list[str]]:
     opaque = im.getchannel("A").getextrema()[0] == 255
     bg = im.getpixel((0, 0)) if opaque else (0, 0, 0, 0)
     if opaque:
-        issues.append("no transparency")
+        issues.append("fake transparency (baked-in checkerboard)" if checkerboard(im) else "no transparency")
         bbox = ImageChops.difference(im.convert("RGB"), Image.new("RGB", im.size, bg[:3])).getbbox()
     else:
         bbox = im.getchannel("A").getbbox()
@@ -202,6 +211,34 @@ def check() -> None:
                 w, h = Image.open(f).size
                 ok = (w, h) == (256, 256) if f.stem.endswith("icon") else 128 <= min(w, h) <= 256
                 assert ok, f"{f}: {w}x{h}"
+
+
+def validate(slugs: list[str]) -> int:
+    """CI check of manual/<slug>/ (all slugs if none given): errors fail, gaps only warn."""
+    known = {line.split("\t")[0] for line in (ROOT / "integrations.tsv").read_text().splitlines()}
+    errors = 0
+    for slug in slugs or sorted(d.name for d in MANUAL.iterdir() if d.is_dir()):
+        folder = MANUAL / slug
+        if not folder.is_dir():
+            continue  # folder deleted in this change
+        problems = [] if slug in known else [(folder, "error", "slug not in integrations.tsv")]
+        for f in sorted(folder.iterdir()):
+            if f.stem not in ROLES:
+                problems.append((f, "error", f"unknown file: name it one of {', '.join(ROLES)}"))
+                continue
+            level = "warning" if slug in ACCEPTED else "error"
+            problems += [(f, level, issue) for issue in normalize(f, f.stem)[3]]
+        has_logo = find(folder, "logo")
+        for role, what in [("dark_icon", "no dark_icon, the icon is used on dark backgrounds"),
+                           ("logo", "no logo, the brand logo falls back to the icon"),
+                           ("dark_logo", "no dark_logo, the logo is used on dark backgrounds")]:
+            if not find(folder, role) and (role != "dark_logo" or has_logo):
+                problems.append((folder, "warning", what))
+        for path, level, msg in problems:
+            print(f"::{level} file={path.relative_to(ROOT)}::{slug}: {msg}")
+            errors += level == "error"
+    print(f"{errors} error(s)")
+    return 1 if errors else 0
 
 
 def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
@@ -334,4 +371,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(validate(sys.argv[2:])) if sys.argv[1:2] == ["--validate"] else main()

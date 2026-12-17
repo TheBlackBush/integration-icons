@@ -1,0 +1,29 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v6
+      # PRs check only the slugs they touch; pushes to main check all of manual/
+      - name: Validate manual icons
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          slugs=""
+          if [ -n "$BASE" ]; then
+            slugs=$(git diff --name-only "$BASE"...HEAD -- manual | cut -d/ -f2 | sort -u)
+            [ -z "$slugs" ] && { echo "no changes under manual/"; exit 0; }
+          fi
+          uv run fetch.py --validate $slugs
