@@ -4,18 +4,20 @@ One folder per guide in `authentik/website/integrations/*/*/index.mdx` (264 uniq
 
 ## Layout
 
+The names end in `_light` / `_dark` so authentik can use `icons/<slug>/icon_$theme.<ext>`.
+
 ```
-icons/<slug>/icon.<svg|png>        square icon, for light backgrounds
-icons/<slug>/dark_icon.<svg|png>   for dark backgrounds
-icons/<slug>/logo.<svg|png>        the brand's logo, in its own aspect ratio
-icons/<slug>/dark_logo.<svg|png>   for dark backgrounds
+icons/<slug>/icon_light.<svg|png>   square icon, for light backgrounds
+icons/<slug>/icon_dark.<svg|png>    for dark backgrounds
+icons/<slug>/logo_light.<svg|png>   the brand's logo, in its own aspect ratio
+icons/<slug>/logo_dark.<svg|png>    for dark backgrounds
 ```
 
 All four files always exist. Gaps are filled the way the Home Assistant server does it, but as copies, because a plain bucket can't fall back on its own:
 
-- `dark_icon` falls back to `icon`.
-- `logo` falls back to `icon`.
-- `dark_logo` falls back to `logo` if there is a real logo, otherwise to `dark_icon`.
+- `icon_dark` falls back to `icon_light`.
+- `logo_light` falls back to `icon_light`.
+- `logo_dark` falls back to `logo_light` if there is a real logo, otherwise to `icon_dark`.
 
 The `variants` column in `manifest.csv` lists which files are real rather than fallback copies.
 
@@ -35,11 +37,11 @@ These follow Home Assistant's [image specification](https://github.com/home-assi
 
 ## Files
 
-- **`fetch.py`:** run it with `uv run fetch.py` (it pulls in Pillow). It downloads into the cache `src/raw/<slug>/{icon,dark_icon}.<ext>`, skipping anything already cached, then builds `icons/`, `manifest.csv` and `index.html`.
+- **`fetch.py`:** run it with `uv run fetch.py` (it pulls in Pillow). It downloads into the cache `src/raw/<slug>/{icon_light,icon_dark}.<ext>`, skipping anything already cached, then builds `icons/`, `manifest.csv` and `index.html`.
   - To fetch an icon again, delete its folder under `src/raw/`.
   - Wrong collection matches go in `OVERRIDES`.
   - `uv run fetch.py --validate [slug ...]` checks `manual/` (CI runs it on every PR for the slugs it touches). It fails on an unknown slug or file name, a PNG without transparency or with a baked-in checkerboard, and a raster upscaled more than 1.5×. Slugs in `ACCEPTED` only warn. It warns when a dark variant or a logo is missing.
-- **`manual/<slug>/`:** your own `icon`, `dark_icon`, `logo` and `dark_logo` files. A manual `icon` replaces everything fetched for that slug. A manual `logo` on its own is added on top of the fetched icon. Guides that share a brand are symlinked folders, as in the Home Assistant repo (for example `ghes -> ghec`, `aws-alb -> aws`); `icons/` always gets real copies.
+- **`manual/<slug>/`:** your own `icon_light`, `icon_dark`, `logo_light` and `logo_dark` files. A manual `icon_light` replaces everything fetched for that slug. A manual `logo_light` on its own is added on top of the fetched icon. Guides that share a brand are symlinked folders, as in the Home Assistant repo (for example `ghes -> ghec`, `aws-alb -> aws`); `icons/` always gets real copies.
 - **`manifest.csv`:** for each slug, the source, the file for each role, `variants`, `issues`, original URL, license, brand guidelines URL and brand hex.
 - **`integrations.tsv`:** slug, category, name and homepage, taken from the docs.
 - **`misc/`:** icons from the old flat layout that aren't integrations, kept as-is. `fetch.py` doesn't touch them.

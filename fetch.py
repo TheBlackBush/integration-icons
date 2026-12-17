@@ -5,7 +5,7 @@
 """Fetch and build an icon set for every authentik integration.
 
 Fetch: Dashboard Icons (color SVG) -> Simple Icons (mono SVG, tinted with brand hex) -> vendor
-favicon, cached in src/raw/<slug>/{icon,dark_icon}.<ext> (skipped when already cached).
+favicon, cached in src/raw/<slug>/{icon_light,icon_dark}.<ext> (skipped when already cached).
 Build: manual/<slug>/ wins over the cache. icons/ is rebuilt from scratch every run, following the
 Home Assistant brands rules (https://github.com/home-assistant/brands#image-specification).
 Run: uv run fetch.py
@@ -28,7 +28,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "icons"
 RAW = ROOT / "src/raw"
 MANUAL = ROOT / "manual"
-ROLES = ["icon", "dark_icon", "logo", "dark_logo"]
+ROLES = ["icon_light", "icon_dark", "logo_light", "logo_dark"]
 WIDE = 1.25  # an icon source wider than this is also used as the logo
 UPSCALE = 1.5  # flag rasters blown up more than this to reach the HA sizes
 DI_CDN = "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main"  # jsDelivr 403s: repo > 50MB
@@ -127,7 +127,7 @@ def normalize(path: Path, role: str) -> tuple[bytes, str, float, list[str]]:
         bbox = im.getchannel("A").getbbox()
     im = im.crop(bbox) if bbox else im  # trim
     w, h = im.size
-    if role.endswith("icon"):
+    if role.startswith("icon"):
         side = max(w, h)
         square = Image.new("RGBA", (side, side), bg)
         square.paste(im, ((side - w) // 2, (side - h) // 2))
@@ -155,7 +155,7 @@ def normalize_svg(text: str, role: str) -> tuple[bytes, str, float, list[str]]:
     except (TypeError, ValueError):
         return text.encode(), "svg", 1.0, ["svg without usable viewBox"]
     aspect = w / h
-    if role.endswith("icon") and w != h:
+    if role.startswith("icon") and w != h:
         side = max(w, h)
         x, y, w, h = x - (side - w) / 2, y - (side - h) / 2, side, side
     new_tag = re.sub(r"\s(viewBox|width|height)\s*=\s*[\"'][^\"']*[\"']", "", tag)
@@ -167,16 +167,16 @@ def build(row: dict) -> None:
     """Write icons/<slug>/<role>.<ext> for all four roles, filling gaps like HA's server does."""
     slug = row["slug"]
     src = {role: find(MANUAL / slug, role) for role in ROLES}
-    if not src["icon"]:
-        src["icon"], src["dark_icon"] = find(RAW / slug, "icon"), find(RAW / slug, "dark_icon")
+    if not src["icon_light"]:
+        src["icon_light"], src["icon_dark"] = find(RAW / slug, "icon_light"), find(RAW / slug, "icon_dark")
     else:
         row["source"] = "manual"
-    if not (src["icon"] or src["logo"]):
+    if not (src["icon_light"] or src["logo_light"]):
         return
     out = OUT / slug
     out.mkdir(parents=True, exist_ok=True)  # a slug can be listed under two categories
     files, issues, real = {}, [], []
-    has_logo = bool(src["logo"] or src["dark_logo"])  # a real logo: never derive one from a wide icon
+    has_logo = bool(src["logo_light"] or src["logo_dark"])  # a real logo: never derive one from a wide icon
     for role in ROLES:
         if not src[role]:
             continue
@@ -186,12 +186,12 @@ def build(row: dict) -> None:
         real.append(role)
         issues += problems
         logo = role.replace("icon", "logo")
-        if role.endswith("icon") and aspect > WIDE and not has_logo:
+        if role.startswith("icon") and aspect > WIDE and not has_logo:
             src[logo] = src[role]  # a wide "icon" is really a logo: square-padded icon + original logo
-    # fallbacks: dark_icon <- icon, logo <- icon, dark_logo <- logo (if a real one) else dark_icon
-    files.setdefault("icon", files.get("logo"))
-    for role, fallback in [("dark_icon", "icon"), ("logo", "icon"),
-                           ("dark_logo", "logo" if "logo" in real else "dark_icon")]:
+    # fallbacks: icon_dark <- icon_light, logo_light <- icon_light, logo_dark <- logo_light (if a real one) else icon_dark
+    files.setdefault("icon_light", files.get("logo_light"))
+    for role, fallback in [("icon_dark", "icon_light"), ("logo_light", "icon_light"),
+                           ("logo_dark", "logo_light" if "logo_light" in real else "icon_dark")]:
         if role not in files:
             name = role + Path(files[fallback]).suffix
             shutil.copy(out / files[fallback], out / name)
@@ -209,7 +209,7 @@ def check() -> None:
             assert f.suffix in (".svg", ".png"), f
             if f.suffix == ".png":
                 w, h = Image.open(f).size
-                ok = (w, h) == (256, 256) if f.stem.endswith("icon") else 128 <= min(w, h) <= 256
+                ok = (w, h) == (256, 256) if f.stem.startswith("icon") else 128 <= min(w, h) <= 256
                 assert ok, f"{f}: {w}x{h}"
 
 
@@ -228,11 +228,11 @@ def validate(slugs: list[str]) -> int:
                 continue
             level = "warning" if slug in ACCEPTED else "error"
             problems += [(f, level, issue) for issue in normalize(f, f.stem)[3]]
-        has_logo = find(folder, "logo")
-        for role, what in [("dark_icon", "no dark_icon, the icon is used on dark backgrounds"),
-                           ("logo", "no logo, the brand logo falls back to the icon"),
-                           ("dark_logo", "no dark_logo, the logo is used on dark backgrounds")]:
-            if not find(folder, role) and (role != "dark_logo" or has_logo):
+        has_logo = find(folder, "logo_light")
+        for role, what in [("icon_dark", "no icon_dark, icon_light is used on dark backgrounds"),
+                           ("logo_light", "no logo_light, the brand logo falls back to icon_light"),
+                           ("logo_dark", "no logo_dark, logo_light is used on dark backgrounds")]:
+            if not find(folder, role) and (role != "logo_dark" or has_logo):
                 problems.append((folder, "warning", what))
         for path, level, msg in problems:
             print(f"::{level} file={path.relative_to(ROOT)}::{slug}: {msg}")
@@ -246,7 +246,7 @@ def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
     slug, home = row["slug"], row["homepage"]
     raw = RAW / slug
     raw.mkdir(parents=True, exist_ok=True)
-    existing = find(raw, "icon")
+    existing = find(raw, "icon_light")
     keys = [norm(slug), norm(row["name"])]
     di_hit = next((di[k] for k in keys if k in di), None)
     si_hit = next((si[k] for k in keys if k in si), None)
@@ -258,9 +258,9 @@ def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
         # DI "colors": "dark" = dark-coloured variant (for light bg), "light" = light-coloured (for dark bg)
         colors = di_meta.get(di_hit, {}).get("colors", {})
         di_hit = colors.get("dark", di_hit)
-        if (dark_hit := colors.get("light")) and dark_hit != di_hit and not find(raw, "dark_icon"):
+        if (dark_hit := colors.get("light")) and dark_hit != di_hit and not find(raw, "icon_dark"):
             dext = "svg" if dark_hit in di_svg else "png"
-            (raw / f"dark_icon.{dext}").write_bytes(get(f"{DI_CDN}/{dext}/{dark_hit}.{dext}")[0])
+            (raw / f"icon_dark.{dext}").write_bytes(get(f"{DI_CDN}/{dext}/{dark_hit}.{dext}")[0])
         ext = "svg" if di_hit in di_svg else "png"
         url = f"{DI_CDN}/{ext}/{di_hit}.{ext}"
         row |= {"source": "dashboard-icons", "url": url, "license": "Apache-2.0 (collection); trademark of owner"}
@@ -270,7 +270,7 @@ def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
             except Exception:  # tree.json sometimes lists an svg that isn't there
                 ext, row["url"] = "png", f"{DI_CDN}/png/{di_hit}.png"
                 data = get(row["url"])[0]
-            (raw / f"icon.{ext}").write_bytes(data)
+            (raw / f"icon_light.{ext}").write_bytes(data)
     elif si_hit:
         lic = si_hit.get("license", {}).get("type", "CC0-1.0")
         row |= {
@@ -282,14 +282,14 @@ def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
         }
         if not existing:
             data = get(row["url"])[0].replace(b"<svg ", f'<svg fill="#{si_hit["hex"]}" '.encode(), 1)
-            (raw / "icon.svg").write_bytes(data)
+            (raw / "icon_light.svg").write_bytes(data)
     elif home:
         row |= {"source": "vendor-favicon", "license": "unlicensed; trademark of owner"}
         if not existing:
             if not (hit := favicon(home)):
                 raise RuntimeError("no favicon found")
             data, ext, row["url"] = hit
-            (raw / f"icon.{ext}").write_bytes(data)
+            (raw / f"icon_light.{ext}").write_bytes(data)
     else:
         raise RuntimeError("no match and no homepage")
 
@@ -314,7 +314,7 @@ def main():
     for line in (ROOT / "integrations.tsv").read_text().splitlines():
         slug, cat, name, home = (line.split("\t") + [""] * 4)[:4]
         row = {"slug": slug, "category": cat, "name": name, "homepage": home}
-        if not find(MANUAL / slug, "icon"):
+        if not find(MANUAL / slug, "icon_light"):
             try:
                 fetch(row, di, di_svg, di_png, di_meta, si)
             except Exception as e:
@@ -357,11 +357,11 @@ def main():
         html.append(f"<h2>{name} ({len(group)})</h2><div class=g>")
         for r in group:
             img = ""
-            if r.get("icon"):
-                img = (f"<span class=l><img class=i src='icons/{r['icon']}'><img class=o src='icons/{r['logo']}'></span>"
-                       f"<span class=d><img class=i src='icons/{r['dark_icon']}'><img class=o src='icons/{r['dark_logo']}'></span>")
+            if r.get("icon_light"):
+                img = (f"<span class=l><img class=i src='icons/{r['icon_light']}'><img class=o src='icons/{r['logo_light']}'></span>"
+                       f"<span class=d><img class=i src='icons/{r['icon_dark']}'><img class=o src='icons/{r['logo_dark']}'></span>")
             real = r.get("variants", "").split()
-            marks = ("D" if "dark_icon" in real else "") + ("L" if "logo" in real else "")
+            marks = ("D" if "icon_dark" in real else "") + ("L" if "logo_light" in real else "")
             title = "; ".join(filter(None, [r["source"], r.get("issues"), r.get("error")]))
             cls = " class=x" if tier(r) == "issues" else ""
             html.append(f"<div class=c>{img}<br><span{cls} title='{title}'>{r['slug']}</span> <span class=v>{marks}</span></div>")
