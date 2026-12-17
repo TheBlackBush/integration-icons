@@ -40,6 +40,7 @@ These follow Home Assistant's [image specification](https://github.com/home-assi
 - **`fetch.py`:** run it with `uv run fetch.py` (it pulls in Pillow). It downloads into the cache `src/raw/<slug>/{icon_light,icon_dark}.<ext>`, skipping anything already cached, then builds `icons/`, `manifest.csv` and `index.html`.
   - To fetch an icon again, delete its folder under `src/raw/`.
   - Wrong collection matches go in `OVERRIDES`.
+  - Dashboard Icons entries whose light and dark variants are labelled backwards go in `SWAPPED`.
   - `uv run fetch.py --validate [slug ...]` checks `manual/` (CI runs it on every PR for the slugs it touches). It fails on an unknown slug or file name, a PNG without transparency or with a baked-in checkerboard, and a raster upscaled more than 1.5×. Slugs in `ACCEPTED` only warn. It warns when a dark variant or a logo is missing.
 - **`manual/<slug>/`:** your own `icon_light`, `icon_dark`, `logo_light` and `logo_dark` files. A manual `icon_light` replaces everything fetched for that slug. A manual `logo_light` on its own is added on top of the fetched icon. Guides that share a brand are symlinked folders, as in the Home Assistant repo (for example `ghes -> ghec`, `aws-alb -> aws`); `icons/` always gets real copies.
 - **`manifest.csv`:** for each slug, the source, the file for each role, `variants`, `issues`, original URL, license, brand guidelines URL and brand hex.
