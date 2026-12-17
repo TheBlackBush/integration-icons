@@ -42,6 +42,8 @@ These follow Home Assistant's [image specification](https://github.com/home-assi
 - **`manual/<slug>/`:** your own `icon`, `dark_icon`, `logo` and `dark_logo` files. A manual `icon` replaces everything fetched for that slug. A manual `logo` on its own is added on top of the fetched icon. Guides that share a brand are symlinked folders, as in the Home Assistant repo (for example `ghes -> ghec`, `aws-alb -> aws`); `icons/` always gets real copies.
 - **`manifest.csv`:** for each slug, the source, the file for each role, `variants`, `issues`, original URL, license, brand guidelines URL and brand hex.
 - **`integrations.tsv`:** slug, category, name and homepage, taken from the docs.
+- **`misc/`:** icons from the old flat layout that aren't integrations, kept as-is. `fetch.py` doesn't touch them.
+- **`_redirects`:** Netlify redirects from the old flat file names to `icons/<slug>/` or `misc/`.
 - **`index.html`:** contact sheet grouped by quality (missing, issues, icon only, partial, complete), showing each icon next to its logo, with a toggle between light and dark grey backgrounds.
 
 ## Sources (in priority order)
