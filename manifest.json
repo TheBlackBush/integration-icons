@@ -1,0 +1,4488 @@
+[
+  {
+    "slug": "affine",
+    "category": "chat-communication-collaboration",
+    "name": "AFFiNE",
+    "homepage": "https://affine.pro/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/affine.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "affine/icon_light.svg",
+    "icon_dark": "affine/icon_dark.svg",
+    "logo_light": "affine/logo_light.svg",
+    "logo_dark": "affine/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "calendarbridge",
+    "category": "chat-communication-collaboration",
+    "name": "CalendarBridge",
+    "homepage": "https://calendarbridge.com",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "calendarbridge/icon_light.png",
+    "icon_dark": "calendarbridge/icon_dark.png",
+    "logo_light": "calendarbridge/logo_light.png",
+    "logo_dark": "calendarbridge/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "chatgpt",
+    "category": "chat-communication-collaboration",
+    "name": "ChatGPT",
+    "homepage": "https://chatgpt.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/chatgpt.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "chatgpt/icon_light.svg",
+    "icon_dark": "chatgpt/icon_dark.svg",
+    "logo_light": "chatgpt/logo_light.svg",
+    "logo_dark": "chatgpt/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "discourse",
+    "category": "chat-communication-collaboration",
+    "name": "Discourse",
+    "homepage": "https://www.discourse.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/discourse.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "discourse/icon_light.svg",
+    "icon_dark": "discourse/icon_dark.svg",
+    "logo_light": "discourse/logo_light.svg",
+    "logo_dark": "discourse/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "espo-crm",
+    "category": "chat-communication-collaboration",
+    "name": "EspoCRM",
+    "homepage": "https://www.espocrm.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/espocrm.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "espo-crm/icon_light.svg",
+    "icon_dark": "espo-crm/icon_dark.svg",
+    "logo_light": "espo-crm/logo_light.svg",
+    "logo_dark": "espo-crm/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "filex",
+    "category": "chat-communication-collaboration",
+    "name": "filex",
+    "homepage": "https://filex.sh",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "filex/icon_light.svg",
+    "icon_dark": "filex/icon_dark.svg",
+    "logo_light": "filex/logo_light.svg",
+    "logo_dark": "filex/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "fluxer",
+    "category": "chat-communication-collaboration",
+    "name": "Fluxer",
+    "homepage": "https://fluxer.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/fluxer.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "fluxer/icon_light.svg",
+    "icon_dark": "fluxer/icon_dark.svg",
+    "logo_light": "fluxer/logo_light.svg",
+    "logo_dark": "fluxer/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "grommunio",
+    "category": "chat-communication-collaboration",
+    "name": "grommunio",
+    "homepage": "https://grommunio.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "grommunio/icon_light.svg",
+    "icon_dark": "grommunio/icon_dark.svg",
+    "logo_light": "grommunio/logo_light.svg",
+    "logo_dark": "grommunio/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "hedgedoc",
+    "category": "chat-communication-collaboration",
+    "name": "HedgeDoc",
+    "homepage": "https://hedgedoc.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/hedgedoc.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "hedgedoc/icon_light.svg",
+    "icon_dark": "hedgedoc/icon_dark.svg",
+    "logo_light": "hedgedoc/logo_light.svg",
+    "logo_dark": "hedgedoc/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "joplin",
+    "category": "chat-communication-collaboration",
+    "name": "Joplin",
+    "homepage": "https://joplinapp.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/joplin.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "joplin/icon_light.svg",
+    "icon_dark": "joplin/icon_dark.svg",
+    "logo_light": "joplin/logo_light.svg",
+    "logo_dark": "joplin/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "kanboard",
+    "category": "chat-communication-collaboration",
+    "name": "Kanboard",
+    "homepage": "https://kanboard.org",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/kanboard.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "kanboard/icon_light.svg",
+    "icon_dark": "kanboard/icon_dark.svg",
+    "logo_light": "kanboard/logo_light.svg",
+    "logo_dark": "kanboard/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "kimai",
+    "category": "chat-communication-collaboration",
+    "name": "Kimai",
+    "homepage": "https://www.kimai.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/kimai.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "kimai/icon_light.svg",
+    "icon_dark": "kimai/icon_dark.svg",
+    "logo_light": "kimai/logo_light.svg",
+    "logo_dark": "kimai/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "linear",
+    "category": "chat-communication-collaboration",
+    "name": "Linear",
+    "homepage": "https://linear.app",
+    "source": "manual",
+    "icon_light": "linear/icon_light.svg",
+    "icon_dark": "linear/icon_dark.svg",
+    "logo_light": "linear/logo_light.svg",
+    "logo_dark": "linear/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "mailcow-logs-viewer",
+    "category": "chat-communication-collaboration",
+    "name": "mailcow Logs Viewer",
+    "homepage": "https://github.com/ShlomiPorush/mailcow-logs-viewer",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/mailcow.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "mailcow-logs-viewer/icon_light.svg",
+    "icon_dark": "mailcow-logs-viewer/icon_dark.svg",
+    "logo_light": "mailcow-logs-viewer/logo_light.svg",
+    "logo_dark": "mailcow-logs-viewer/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "mailcow",
+    "category": "chat-communication-collaboration",
+    "name": "mailcow",
+    "homepage": "https://mailcow.email/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/mailcow.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "mailcow/icon_light.svg",
+    "icon_dark": "mailcow/icon_dark.svg",
+    "logo_light": "mailcow/logo_light.svg",
+    "logo_dark": "mailcow/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "mastodon",
+    "category": "chat-communication-collaboration",
+    "name": "Mastodon",
+    "homepage": "https://joinmastodon.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/mastodon.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "mastodon/icon_light.svg",
+    "icon_dark": "mastodon/icon_dark.svg",
+    "logo_light": "mastodon/logo_light.svg",
+    "logo_dark": "mastodon/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "matrix-synapse",
+    "category": "chat-communication-collaboration",
+    "name": "Matrix Synapse",
+    "homepage": "https://github.com/element-hq/synapse",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/matrix-synapse.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "matrix-synapse/icon_light.svg",
+    "icon_dark": "matrix-synapse/icon_dark.svg",
+    "logo_light": "matrix-synapse/logo_light.svg",
+    "logo_dark": "matrix-synapse/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "mattermost",
+    "category": "chat-communication-collaboration",
+    "name": "Mattermost",
+    "homepage": "https://mattermost.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/mattermost.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "mattermost/icon_light.svg",
+    "icon_dark": "mattermost/icon_dark.svg",
+    "logo_light": "mattermost/logo_light.svg",
+    "logo_dark": "mattermost/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "mautic",
+    "category": "chat-communication-collaboration",
+    "name": "Mautic",
+    "homepage": "https://mautic.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/mautic.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "mautic/icon_light.svg",
+    "icon_dark": "mautic/icon_dark.svg",
+    "logo_light": "mautic/logo_light.svg",
+    "logo_dark": "mautic/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "memos",
+    "category": "chat-communication-collaboration",
+    "name": "Memos",
+    "homepage": "https://usememos.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/memos.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "memos/icon_light.svg",
+    "icon_dark": "memos/icon_dark.svg",
+    "logo_light": "memos/logo_light.svg",
+    "logo_dark": "memos/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "mobilizon",
+    "category": "chat-communication-collaboration",
+    "name": "Mobilizon",
+    "homepage": "https://joinmobilizon.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/mobilizon.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "mobilizon/icon_light.svg",
+    "icon_dark": "mobilizon/icon_dark.svg",
+    "logo_light": "mobilizon/logo_light.svg",
+    "logo_dark": "mobilizon/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "nextcloud",
+    "category": "chat-communication-collaboration",
+    "name": "Nextcloud",
+    "homepage": "https://nextcloud.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/nextcloud.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "nextcloud/icon_light.svg",
+    "icon_dark": "nextcloud/icon_dark.svg",
+    "logo_light": "nextcloud/logo_light.svg",
+    "logo_dark": "nextcloud/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "onecal",
+    "category": "chat-communication-collaboration",
+    "name": "OneCal",
+    "homepage": "https://www.onecal.io",
+    "source": "manual",
+    "icon_light": "onecal/icon_light.png",
+    "icon_dark": "onecal/icon_dark.png",
+    "logo_light": "onecal/logo_light.png",
+    "logo_dark": "onecal/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "onlyoffice",
+    "category": "chat-communication-collaboration",
+    "name": "OnlyOffice",
+    "homepage": "https://www.onlyoffice.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/onlyoffice.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "onlyoffice/icon_light.svg",
+    "icon_dark": "onlyoffice/icon_dark.svg",
+    "logo_light": "onlyoffice/logo_light.svg",
+    "logo_dark": "onlyoffice/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "opencloud",
+    "category": "chat-communication-collaboration",
+    "name": "OpenCloud",
+    "homepage": "https://opencloud.eu",
+    "source": "manual",
+    "icon_light": "opencloud/icon_light.svg",
+    "icon_dark": "opencloud/icon_dark.svg",
+    "logo_light": "opencloud/logo_light.svg",
+    "logo_dark": "opencloud/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "openproject",
+    "category": "chat-communication-collaboration",
+    "name": "OpenProject",
+    "homepage": "https://www.openproject.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/openproject.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "openproject/icon_light.svg",
+    "icon_dark": "openproject/icon_dark.svg",
+    "logo_light": "openproject/logo_light.svg",
+    "logo_dark": "openproject/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "owncloud",
+    "category": "chat-communication-collaboration",
+    "name": "ownCloud",
+    "homepage": "https://owncloud.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/owncloud.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "owncloud/icon_light.svg",
+    "icon_dark": "owncloud/icon_dark.svg",
+    "logo_light": "owncloud/logo_light.svg",
+    "logo_dark": "owncloud/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "placetel",
+    "category": "chat-communication-collaboration",
+    "name": "Placetel",
+    "homepage": "https://www.placetel.de/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "placetel/icon_light.svg",
+    "icon_dark": "placetel/icon_dark.svg",
+    "logo_light": "placetel/logo_light.svg",
+    "logo_dark": "placetel/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "plane",
+    "category": "chat-communication-collaboration",
+    "name": "Plane",
+    "homepage": "https://plane.so/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/plane.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "plane/icon_light.svg",
+    "icon_dark": "plane/icon_dark.png",
+    "logo_light": "plane/logo_light.svg",
+    "logo_dark": "plane/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "planka",
+    "category": "chat-communication-collaboration",
+    "name": "Planka",
+    "homepage": "https://planka.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/planka-dark.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "planka/icon_light.svg",
+    "icon_dark": "planka/icon_dark.svg",
+    "logo_light": "planka/logo_light.svg",
+    "logo_dark": "planka/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "rocketchat",
+    "category": "chat-communication-collaboration",
+    "name": "Rocket.Chat",
+    "homepage": "https://www.rocket.chat/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/rocket-chat.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "rocketchat/icon_light.svg",
+    "icon_dark": "rocketchat/icon_dark.svg",
+    "logo_light": "rocketchat/logo_light.svg",
+    "logo_dark": "rocketchat/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "roundcube",
+    "category": "chat-communication-collaboration",
+    "name": "Roundcube",
+    "homepage": "https://roundcube.net",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/roundcube.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "roundcube/icon_light.svg",
+    "icon_dark": "roundcube/icon_dark.svg",
+    "logo_light": "roundcube/logo_light.svg",
+    "logo_dark": "roundcube/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "seatable",
+    "category": "chat-communication-collaboration",
+    "name": "SeaTable",
+    "homepage": "https://seatable.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/seatable.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "seatable/icon_light.svg",
+    "icon_dark": "seatable/icon_dark.svg",
+    "logo_light": "seatable/logo_light.svg",
+    "logo_dark": "seatable/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "sharepoint-se",
+    "category": "chat-communication-collaboration",
+    "name": "SharePoint Server SE",
+    "homepage": "https://www.microsoft.com/en-us/download/details.aspx?id=103599",
+    "source": "manual",
+    "icon_light": "sharepoint-se/icon_light.svg",
+    "icon_dark": "sharepoint-se/icon_dark.svg",
+    "logo_light": "sharepoint-se/logo_light.svg",
+    "logo_dark": "sharepoint-se/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "slack",
+    "category": "chat-communication-collaboration",
+    "name": "Slack",
+    "homepage": "https://slack.com",
+    "source": "manual",
+    "icon_light": "slack/icon_light.svg",
+    "icon_dark": "slack/icon_dark.svg",
+    "logo_light": "slack/logo_light.svg",
+    "logo_dark": "slack/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "thelounge",
+    "category": "chat-communication-collaboration",
+    "name": "The Lounge",
+    "homepage": "https://thelounge.chat/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/thelounge.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "thelounge/icon_light.svg",
+    "icon_dark": "thelounge/icon_dark.svg",
+    "logo_light": "thelounge/logo_light.svg",
+    "logo_dark": "thelounge/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "vikunja",
+    "category": "chat-communication-collaboration",
+    "name": "Vikunja",
+    "homepage": "https://vikunja.io/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/vikunja.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "vikunja/icon_light.svg",
+    "icon_dark": "vikunja/icon_dark.svg",
+    "logo_light": "vikunja/logo_light.svg",
+    "logo_dark": "vikunja/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "wekan",
+    "category": "chat-communication-collaboration",
+    "name": "Wekan",
+    "homepage": "https://wekan.fi/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/wekan.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "wekan/icon_light.svg",
+    "icon_dark": "wekan/icon_dark.svg",
+    "logo_light": "wekan/logo_light.svg",
+    "logo_dark": "wekan/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "writefreely",
+    "category": "chat-communication-collaboration",
+    "name": "WriteFreely",
+    "homepage": "https://writefreely.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/writefreely.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "writefreely/icon_light.svg",
+    "icon_dark": "writefreely/icon_dark.svg",
+    "logo_light": "writefreely/logo_light.svg",
+    "logo_dark": "writefreely/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "zoom",
+    "category": "chat-communication-collaboration",
+    "name": "Zoom",
+    "homepage": "https://zoom.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/zoom.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "zoom/icon_light.svg",
+    "icon_dark": "zoom/icon_dark.svg",
+    "logo_light": "zoom/logo_light.svg",
+    "logo_dark": "zoom/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "zulip",
+    "category": "chat-communication-collaboration",
+    "name": "Zulip",
+    "homepage": "https://zulip.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/zulip.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "zulip/icon_light.svg",
+    "icon_dark": "zulip/icon_dark.svg",
+    "logo_light": "zulip/logo_light.svg",
+    "logo_dark": "zulip/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "aws-alb",
+    "category": "cloud-providers",
+    "name": "Amazon Web Services (Application Load Balancer)",
+    "homepage": "https://aws.amazon.com/elasticloadbalancing/application-load-balancer/",
+    "source": "manual",
+    "icon_light": "aws-alb/icon_light.svg",
+    "icon_dark": "aws-alb/icon_dark.svg",
+    "logo_light": "aws-alb/logo_light.svg",
+    "logo_dark": "aws-alb/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "aws-classic",
+    "category": "cloud-providers",
+    "name": "Amazon Web Services (Classic IAM)",
+    "homepage": "https://aws.amazon.com",
+    "source": "manual",
+    "icon_light": "aws-classic/icon_light.svg",
+    "icon_dark": "aws-classic/icon_dark.svg",
+    "logo_light": "aws-classic/logo_light.svg",
+    "logo_dark": "aws-classic/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "aws",
+    "category": "cloud-providers",
+    "name": "Amazon Web Services (IAM Identity Center)",
+    "homepage": "https://aws.amazon.com",
+    "source": "manual",
+    "icon_light": "aws/icon_light.svg",
+    "icon_dark": "aws/icon_dark.svg",
+    "logo_light": "aws/logo_light.svg",
+    "logo_dark": "aws/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "digitalocean",
+    "category": "cloud-providers",
+    "name": "DigitalOcean",
+    "homepage": "https://www.digitalocean.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/digital-ocean.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "digitalocean/icon_light.svg",
+    "icon_dark": "digitalocean/icon_dark.svg",
+    "logo_light": "digitalocean/logo_light.svg",
+    "logo_dark": "digitalocean/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "google-cloud-workforce-identity-federation",
+    "category": "cloud-providers",
+    "name": "Google Cloud Workforce Identity Federation",
+    "homepage": "https://docs.cloud.google.com/iam/docs/workforce-identity-federation",
+    "source": "manual",
+    "icon_light": "google-cloud-workforce-identity-federation/icon_light.png",
+    "icon_dark": "google-cloud-workforce-identity-federation/icon_dark.png",
+    "logo_light": "google-cloud-workforce-identity-federation/logo_light.png",
+    "logo_dark": "google-cloud-workforce-identity-federation/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "google",
+    "category": "cloud-providers",
+    "name": "Google Workspace",
+    "homepage": "https://workspace.google.com",
+    "source": "manual",
+    "icon_light": "google/icon_light.png",
+    "icon_dark": "google/icon_dark.png",
+    "logo_light": "google/logo_light.png",
+    "logo_dark": "google/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "hashicorp-cloud",
+    "category": "cloud-providers",
+    "name": "HashiCorp Cloud Platform",
+    "homepage": "https://www.hashicorp.com/en",
+    "source": "manual",
+    "icon_light": "hashicorp-cloud/icon_light.svg",
+    "icon_dark": "hashicorp-cloud/icon_dark.svg",
+    "logo_light": "hashicorp-cloud/logo_light.svg",
+    "logo_dark": "hashicorp-cloud/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "oracle-cloud",
+    "category": "cloud-providers",
+    "name": "Oracle Cloud",
+    "homepage": "https://www.oracle.com/cloud/",
+    "source": "manual",
+    "icon_light": "oracle-cloud/icon_light.svg",
+    "icon_dark": "oracle-cloud/icon_dark.svg",
+    "logo_light": "oracle-cloud/logo_light.svg",
+    "logo_dark": "oracle-cloud/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "ovhcloud",
+    "category": "cloud-providers",
+    "name": "OVHcloud",
+    "homepage": "https://www.ovhcloud.com",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "ovhcloud/icon_light.svg",
+    "icon_dark": "ovhcloud/icon_dark.svg",
+    "logo_light": "ovhcloud/logo_light.svg",
+    "logo_dark": "ovhcloud/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "wasabi",
+    "category": "cloud-providers",
+    "name": "Wasabi",
+    "homepage": "https://wasabi.com",
+    "source": "simple-icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons/wasabi.svg",
+    "license": "CC0-1.0 (collection); trademark of owner",
+    "guidelines": "",
+    "brand_hex": "01CD3E",
+    "icon_light": "wasabi/icon_light.svg",
+    "icon_dark": "wasabi/icon_dark.svg",
+    "logo_light": "wasabi/logo_light.svg",
+    "logo_dark": "wasabi/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "dashy",
+    "category": "dashboards",
+    "name": "Dashy",
+    "homepage": "https://dashy.to/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/dashy.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "dashy/icon_light.png",
+    "icon_dark": "dashy/icon_dark.png",
+    "logo_light": "dashy/logo_light.png",
+    "logo_dark": "dashy/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "excalidash",
+    "category": "dashboards",
+    "name": "ExcaliDash",
+    "homepage": "https://github.com/ZimengXiong/ExcaliDash",
+    "source": "manual",
+    "icon_light": "excalidash/icon_light.svg",
+    "icon_dark": "excalidash/icon_dark.svg",
+    "logo_light": "excalidash/logo_light.svg",
+    "logo_dark": "excalidash/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "homarr",
+    "category": "dashboards",
+    "name": "Homarr",
+    "homepage": "https://homarr.dev/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/homarr.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "homarr/icon_light.svg",
+    "icon_dark": "homarr/icon_dark.svg",
+    "logo_light": "homarr/logo_light.svg",
+    "logo_dark": "homarr/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "linkwarden",
+    "category": "dashboards",
+    "name": "Linkwarden",
+    "homepage": "https://linkwarden.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/linkwarden.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "linkwarden/icon_light.png",
+    "icon_dark": "linkwarden/icon_dark.png",
+    "logo_light": "linkwarden/logo_light.png",
+    "logo_dark": "linkwarden/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "organizr",
+    "category": "dashboards",
+    "name": "Organizr",
+    "homepage": "https://organizr.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/organizr.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "organizr/icon_light.png",
+    "icon_dark": "organizr/icon_dark.png",
+    "logo_light": "organizr/logo_light.png",
+    "logo_dark": "organizr/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "buildbuddy",
+    "category": "development",
+    "name": "BuildBuddy",
+    "homepage": "https://www.buildbuddy.io/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "buildbuddy/icon_light.svg",
+    "icon_dark": "buildbuddy/icon_dark.svg",
+    "logo_light": "buildbuddy/logo_light.svg",
+    "logo_dark": "buildbuddy/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "claude-code",
+    "category": "development",
+    "name": "Claude Code (authentik Agent)",
+    "homepage": "https://code.claude.com/docs/en/overview",
+    "source": "manual",
+    "icon_light": "claude-code/icon_light.svg",
+    "icon_dark": "claude-code/icon_dark.svg",
+    "logo_light": "claude-code/logo_light.svg",
+    "logo_dark": "claude-code/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "coder",
+    "category": "development",
+    "name": "Coder",
+    "homepage": "https://coder.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/coder.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "coder/icon_light.svg",
+    "icon_dark": "coder/icon_dark.svg",
+    "logo_light": "coder/logo_light.svg",
+    "logo_dark": "coder/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "convex",
+    "category": "development",
+    "name": "Convex",
+    "homepage": "https://www.convex.dev/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/convex.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "convex/icon_light.svg",
+    "icon_dark": "convex/icon_dark.svg",
+    "logo_light": "convex/logo_light.svg",
+    "logo_dark": "convex/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "cursor",
+    "category": "development",
+    "name": "Cursor",
+    "homepage": "https://cursor.com",
+    "source": "simple-icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons/cursor.svg",
+    "license": "CC0-1.0 (collection); trademark of owner",
+    "guidelines": "",
+    "brand_hex": "000000",
+    "icon_light": "cursor/icon_light.svg",
+    "icon_dark": "cursor/icon_dark.svg",
+    "logo_light": "cursor/logo_light.svg",
+    "logo_dark": "cursor/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "engomo",
+    "category": "development",
+    "name": "engomo",
+    "homepage": "https://engomo.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "engomo/icon_light.png",
+    "icon_dark": "engomo/icon_dark.png",
+    "logo_light": "engomo/logo_light.svg",
+    "logo_dark": "engomo/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": "no transparency"
+  },
+  {
+    "slug": "forgejo",
+    "category": "development",
+    "name": "Forgejo",
+    "homepage": "https://forgejo.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/forgejo.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "forgejo/icon_light.svg",
+    "icon_dark": "forgejo/icon_dark.svg",
+    "logo_light": "forgejo/logo_light.svg",
+    "logo_dark": "forgejo/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "frappe",
+    "category": "development",
+    "name": "Frappe",
+    "homepage": "https://frappe.io/",
+    "source": "simple-icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons/frappe.svg",
+    "license": "CC0-1.0 (collection); trademark of owner",
+    "guidelines": "",
+    "brand_hex": "0089FF",
+    "icon_light": "frappe/icon_light.svg",
+    "icon_dark": "frappe/icon_dark.svg",
+    "logo_light": "frappe/logo_light.svg",
+    "logo_dark": "frappe/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "ghec-emu",
+    "category": "development",
+    "name": "GitHub Enterprise EMU",
+    "homepage": "https://github.com/enterprise",
+    "source": "manual",
+    "icon_light": "ghec-emu/icon_light.svg",
+    "icon_dark": "ghec-emu/icon_dark.svg",
+    "logo_light": "ghec-emu/logo_light.svg",
+    "logo_dark": "ghec-emu/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "ghec",
+    "category": "development",
+    "name": "GitHub Enterprise Cloud",
+    "homepage": "https://github.com/enterprise",
+    "source": "manual",
+    "icon_light": "ghec/icon_light.svg",
+    "icon_dark": "ghec/icon_dark.svg",
+    "logo_light": "ghec/logo_light.svg",
+    "logo_dark": "ghec/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "ghes",
+    "category": "development",
+    "name": "GitHub Enterprise Server",
+    "homepage": "https://github.com/enterprise",
+    "source": "manual",
+    "icon_light": "ghes/icon_light.svg",
+    "icon_dark": "ghes/icon_dark.svg",
+    "logo_light": "ghes/logo_light.svg",
+    "logo_dark": "ghes/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "gitea",
+    "category": "development",
+    "name": "Gitea",
+    "homepage": "https://gitea.io/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/gitea.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "gitea/icon_light.svg",
+    "icon_dark": "gitea/icon_dark.svg",
+    "logo_light": "gitea/logo_light.svg",
+    "logo_dark": "gitea/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "gitlab",
+    "category": "development",
+    "name": "GitLab",
+    "homepage": "https://about.gitlab.com/",
+    "source": "manual",
+    "icon_light": "gitlab/icon_light.svg",
+    "icon_dark": "gitlab/icon_dark.svg",
+    "logo_light": "gitlab/logo_light.svg",
+    "logo_dark": "gitlab/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "gravitee",
+    "category": "development",
+    "name": "Gravitee",
+    "homepage": "https://www.gravitee.io/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "gravitee/icon_light.svg",
+    "icon_dark": "gravitee/icon_dark.svg",
+    "logo_light": "gravitee/logo_light.svg",
+    "logo_dark": "gravitee/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "jenkins",
+    "category": "development",
+    "name": "Jenkins",
+    "homepage": "https://www.jenkins.io/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/jenkins.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "jenkins/icon_light.svg",
+    "icon_dark": "jenkins/icon_dark.svg",
+    "logo_light": "jenkins/logo_light.svg",
+    "logo_dark": "jenkins/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "n8n",
+    "category": "development",
+    "name": "n8n",
+    "homepage": "https://n8n.io/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/n8n.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "n8n/icon_light.svg",
+    "icon_dark": "n8n/icon_dark.svg",
+    "logo_light": "n8n/logo_light.svg",
+    "logo_dark": "n8n/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "nocodb",
+    "category": "development",
+    "name": "NocoDB",
+    "homepage": "https://nocodb.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/nocodb.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "nocodb/icon_light.svg",
+    "icon_dark": "nocodb/icon_dark.svg",
+    "logo_light": "nocodb/logo_light.svg",
+    "logo_dark": "nocodb/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "node-red",
+    "category": "development",
+    "name": "Node-RED",
+    "homepage": "https://nodered.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/node-red.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "node-red/icon_light.svg",
+    "icon_dark": "node-red/icon_dark.svg",
+    "logo_light": "node-red/logo_light.svg",
+    "logo_dark": "node-red/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "opencode",
+    "category": "development",
+    "name": "OpenCode",
+    "homepage": "https://opencode.ai/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/opencode-dark.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "opencode/icon_light.svg",
+    "icon_dark": "opencode/icon_dark.svg",
+    "logo_light": "opencode/logo_light.svg",
+    "logo_dark": "opencode/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "sonar-qube",
+    "category": "development",
+    "name": "SonarQube",
+    "homepage": "https://www.sonarsource.com/products/sonarqube/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/sonarqube.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "sonar-qube/icon_light.svg",
+    "icon_dark": "sonar-qube/icon_dark.svg",
+    "logo_light": "sonar-qube/logo_light.svg",
+    "logo_dark": "sonar-qube/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "weblate",
+    "category": "development",
+    "name": "Weblate",
+    "homepage": "https://weblate.org/",
+    "source": "simple-icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons/weblate.svg",
+    "license": "GPL-3.0-only (collection); trademark of owner",
+    "guidelines": "",
+    "brand_hex": "2ECCAA",
+    "icon_light": "weblate/icon_light.svg",
+    "icon_dark": "weblate/icon_dark.svg",
+    "logo_light": "weblate/logo_light.svg",
+    "logo_dark": "weblate/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "apple",
+    "category": "device-management",
+    "name": "Apple Business Manager",
+    "homepage": "https://www.apple.com/business/",
+    "source": "manual",
+    "icon_light": "apple/icon_light.svg",
+    "icon_dark": "apple/icon_dark.svg",
+    "logo_light": "apple/logo_light.svg",
+    "logo_dark": "apple/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "fleet",
+    "category": "device-management",
+    "name": "Fleet",
+    "homepage": "https://fleetdm.com/",
+    "source": "manual",
+    "icon_light": "fleet/icon_light.svg",
+    "icon_dark": "fleet/icon_dark.svg",
+    "logo_light": "fleet/logo_light.svg",
+    "logo_dark": "fleet/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "meshcentral",
+    "category": "device-management",
+    "name": "MeshCentral",
+    "homepage": "https://meshcentral.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/meshcentral.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "meshcentral/icon_light.png",
+    "icon_dark": "meshcentral/icon_dark.png",
+    "logo_light": "meshcentral/logo_light.png",
+    "logo_dark": "meshcentral/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": "no transparency"
+  },
+  {
+    "slug": "omnissa-workspace-one-access",
+    "category": "device-management",
+    "name": "Omnissa Workspace ONE Access",
+    "homepage": "https://www.omnissa.com/products/omnissa-access/",
+    "source": "manual",
+    "icon_light": "omnissa-workspace-one-access/icon_light.png",
+    "icon_dark": "omnissa-workspace-one-access/icon_dark.png",
+    "logo_light": "omnissa-workspace-one-access/logo_light.png",
+    "logo_dark": "omnissa-workspace-one-access/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "appflowy",
+    "category": "documentation",
+    "name": "AppFlowy",
+    "homepage": "https://appflowy.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/appflowy.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "appflowy/icon_light.svg",
+    "icon_dark": "appflowy/icon_dark.svg",
+    "logo_light": "appflowy/logo_light.svg",
+    "logo_dark": "appflowy/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "bookstack",
+    "category": "documentation",
+    "name": "BookStack",
+    "homepage": "https://www.bookstackapp.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/bookstack.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "bookstack/icon_light.svg",
+    "icon_dark": "bookstack/icon_dark.svg",
+    "logo_light": "bookstack/logo_light.svg",
+    "logo_dark": "bookstack/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "dokuwiki",
+    "category": "documentation",
+    "name": "DokuWiki",
+    "homepage": "https://www.dokuwiki.org/dokuwiki",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/dokuwiki.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "dokuwiki/icon_light.svg",
+    "icon_dark": "dokuwiki/icon_dark.svg",
+    "logo_light": "dokuwiki/logo_light.svg",
+    "logo_dark": "dokuwiki/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "dropbox-sign",
+    "category": "documentation",
+    "name": "Dropbox Sign",
+    "homepage": "https://sign.dropbox.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "dropbox-sign/icon_light.png",
+    "icon_dark": "dropbox-sign/icon_dark.png",
+    "logo_light": "dropbox-sign/logo_light.png",
+    "logo_dark": "dropbox-sign/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "glpi",
+    "category": "documentation",
+    "name": "GLPI",
+    "homepage": "https://www.glpi-project.org",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/glpi.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "glpi/icon_light.svg",
+    "icon_dark": "glpi/icon_dark.svg",
+    "logo_light": "glpi/logo_light.svg",
+    "logo_dark": "glpi/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "karakeep",
+    "category": "documentation",
+    "name": "Karakeep",
+    "homepage": "https://karakeep.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/karakeep-dark.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "karakeep/icon_light.svg",
+    "icon_dark": "karakeep/icon_dark.svg",
+    "logo_light": "karakeep/logo_light.svg",
+    "logo_dark": "karakeep/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "kitchenowl",
+    "category": "documentation",
+    "name": "KitchenOwl",
+    "homepage": "https://kitchenowl.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/kitchenowl.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "kitchenowl/icon_light.svg",
+    "icon_dark": "kitchenowl/icon_dark.svg",
+    "logo_light": "kitchenowl/logo_light.svg",
+    "logo_dark": "kitchenowl/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "mealie",
+    "category": "documentation",
+    "name": "Mealie",
+    "homepage": "https://mealie.io/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/mealie.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "mealie/icon_light.svg",
+    "icon_dark": "mealie/icon_dark.svg",
+    "logo_light": "mealie/logo_light.svg",
+    "logo_dark": "mealie/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "netbox",
+    "category": "documentation",
+    "name": "NetBox",
+    "homepage": "https://netboxlabs.com/products/netbox/",
+    "source": "manual",
+    "icon_light": "netbox/icon_light.svg",
+    "icon_dark": "netbox/icon_dark.svg",
+    "logo_light": "netbox/logo_light.svg",
+    "logo_dark": "netbox/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "notion",
+    "category": "documentation",
+    "name": "Notion",
+    "homepage": "https://www.notion.com",
+    "source": "manual",
+    "icon_light": "notion/icon_light.svg",
+    "icon_dark": "notion/icon_dark.svg",
+    "logo_light": "notion/logo_light.svg",
+    "logo_dark": "notion/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "outline",
+    "category": "documentation",
+    "name": "Outline",
+    "homepage": "https://www.getoutline.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/outline.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "outline/icon_light.svg",
+    "icon_dark": "outline/icon_dark.svg",
+    "logo_light": "outline/logo_light.svg",
+    "logo_dark": "outline/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "paperless-ng",
+    "category": "documentation",
+    "name": "Paperless-ng",
+    "homepage": "https://github.com/jonaswinkler/paperless-ng",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/paperless-ng.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "paperless-ng/icon_light.svg",
+    "icon_dark": "paperless-ng/icon_dark.svg",
+    "logo_light": "paperless-ng/logo_light.svg",
+    "logo_dark": "paperless-ng/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "paperless-ngx",
+    "category": "documentation",
+    "name": "Paperless-ngx",
+    "homepage": "https://docs.paperless-ngx.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/paperless-ngx.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "paperless-ngx/icon_light.svg",
+    "icon_dark": "paperless-ngx/icon_dark.svg",
+    "logo_light": "paperless-ngx/logo_light.svg",
+    "logo_dark": "paperless-ngx/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "papra",
+    "category": "documentation",
+    "name": "Papra",
+    "homepage": "https://papra.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/papra.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "papra/icon_light.svg",
+    "icon_dark": "papra/icon_dark.svg",
+    "logo_light": "papra/logo_light.svg",
+    "logo_dark": "papra/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "snipe-it",
+    "category": "documentation",
+    "name": "Snipe-IT",
+    "homepage": "https://snipeitapp.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/snipe-it.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "snipe-it/icon_light.png",
+    "icon_dark": "snipe-it/icon_dark.png",
+    "logo_light": "snipe-it/logo_light.png",
+    "logo_dark": "snipe-it/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "stirling-pdf",
+    "category": "documentation",
+    "name": "Stirling PDF",
+    "homepage": "https://stirling.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/stirling-pdf.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "stirling-pdf/icon_light.svg",
+    "icon_dark": "stirling-pdf/icon_dark.svg",
+    "logo_light": "stirling-pdf/logo_light.svg",
+    "logo_dark": "stirling-pdf/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "tandoor",
+    "category": "documentation",
+    "name": "Tandoor",
+    "homepage": "https://tandoor.dev/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "tandoor/icon_light.svg",
+    "icon_dark": "tandoor/icon_dark.svg",
+    "logo_light": "tandoor/logo_light.svg",
+    "logo_dark": "tandoor/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "wiki-js",
+    "category": "documentation",
+    "name": "Wiki.js",
+    "homepage": "https://js.wiki/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/wikijs.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "wiki-js/icon_light.svg",
+    "icon_dark": "wiki-js/icon_dark.svg",
+    "logo_light": "wiki-js/logo_light.svg",
+    "logo_dark": "wiki-js/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "youtrack",
+    "category": "documentation",
+    "name": "YouTrack",
+    "homepage": "https://www.jetbrains.com/youtrack/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "youtrack/icon_light.svg",
+    "icon_dark": "youtrack/icon_dark.svg",
+    "logo_light": "youtrack/logo_light.svg",
+    "logo_dark": "youtrack/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "arcane",
+    "category": "hypervisors-orchestrators",
+    "name": "Arcane",
+    "homepage": "https://getarcane.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/arcane.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "arcane/icon_light.svg",
+    "icon_dark": "arcane/icon_dark.svg",
+    "logo_light": "arcane/logo_light.svg",
+    "logo_dark": "arcane/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "incus",
+    "category": "hypervisors-orchestrators",
+    "name": "Incus",
+    "homepage": "https://linuxcontainers.org/incus/",
+    "source": "manual",
+    "icon_light": "incus/icon_light.png",
+    "icon_dark": "incus/icon_dark.png",
+    "logo_light": "incus/logo_light.png",
+    "logo_dark": "incus/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "nutanix-pc",
+    "category": "hypervisors-orchestrators",
+    "name": "Nutanix Prism Central",
+    "homepage": "https://www.nutanix.com/products/prism",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/nutanix.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "nutanix-pc/icon_light.svg",
+    "icon_dark": "nutanix-pc/icon_dark.svg",
+    "logo_light": "nutanix-pc/logo_light.svg",
+    "logo_dark": "nutanix-pc/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "nutanix-pe",
+    "category": "hypervisors-orchestrators",
+    "name": "Nutanix Prism Element",
+    "homepage": "https://www.nutanixbible.com/3a-book-of-prism-architecture.html",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/nutanix.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "nutanix-pe/icon_light.svg",
+    "icon_dark": "nutanix-pe/icon_dark.svg",
+    "logo_light": "nutanix-pe/logo_light.svg",
+    "logo_dark": "nutanix-pe/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "portainer",
+    "category": "hypervisors-orchestrators",
+    "name": "Portainer",
+    "homepage": "https://www.portainer.io/",
+    "source": "manual",
+    "icon_light": "portainer/icon_light.svg",
+    "icon_dark": "portainer/icon_dark.svg",
+    "logo_light": "portainer/logo_light.svg",
+    "logo_dark": "portainer/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "proxmox-ve",
+    "category": "hypervisors-orchestrators",
+    "name": "Proxmox VE",
+    "homepage": "https://www.proxmox.com/en/products/proxmox-virtual-environment",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/proxmox.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "proxmox-ve/icon_light.svg",
+    "icon_dark": "proxmox-ve/icon_dark.svg",
+    "logo_light": "proxmox-ve/logo_light.svg",
+    "logo_dark": "proxmox-ve/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "rancher",
+    "category": "hypervisors-orchestrators",
+    "name": "Rancher",
+    "homepage": "https://www.rancher.com/",
+    "source": "manual",
+    "icon_light": "rancher/icon_light.svg",
+    "icon_dark": "rancher/icon_dark.svg",
+    "logo_light": "rancher/logo_light.svg",
+    "logo_dark": "rancher/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "vmware-cloud-director",
+    "category": "hypervisors-orchestrators",
+    "name": "VMware Cloud Director",
+    "homepage": "https://www.vmware.com/products/cloud-infrastructure/cloud-director",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/vmware.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "vmware-cloud-director/icon_light.svg",
+    "icon_dark": "vmware-cloud-director/icon_dark.svg",
+    "logo_light": "vmware-cloud-director/logo_light.svg",
+    "logo_dark": "vmware-cloud-director/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "vmware-cloud-foundation-9",
+    "category": "hypervisors-orchestrators",
+    "name": "VMware Cloud Foundation 9",
+    "homepage": "https://www.vmware.com/products/cloud-infrastructure/vmware-cloud-foundation",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/vmware.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "vmware-cloud-foundation-9/icon_light.svg",
+    "icon_dark": "vmware-cloud-foundation-9/icon_dark.svg",
+    "logo_light": "vmware-cloud-foundation-9/logo_light.svg",
+    "logo_dark": "vmware-cloud-foundation-9/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "vmware-vcenter",
+    "category": "hypervisors-orchestrators",
+    "name": "VMware vCenter",
+    "homepage": "https://www.vmware.com/products/cloud-infrastructure/vcenter/future-overview",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/vmware-vcenter.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "vmware-vcenter/icon_light.png",
+    "icon_dark": "vmware-vcenter/icon_dark.png",
+    "logo_light": "vmware-vcenter/logo_light.png",
+    "logo_dark": "vmware-vcenter/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "xen-orchestra",
+    "category": "hypervisors-orchestrators",
+    "name": "Xen Orchestra",
+    "homepage": "https://xen-orchestra.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/xen-orchestra.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "xen-orchestra/icon_light.svg",
+    "icon_dark": "xen-orchestra/icon_dark.svg",
+    "logo_light": "xen-orchestra/logo_light.svg",
+    "logo_dark": "xen-orchestra/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "apache-guacamole",
+    "category": "infrastructure",
+    "name": "Apache Guacamole",
+    "homepage": "https://guacamole.apache.org/",
+    "source": "manual",
+    "icon_light": "apache-guacamole/icon_light.png",
+    "icon_dark": "apache-guacamole/icon_dark.png",
+    "logo_light": "apache-guacamole/logo_light.png",
+    "logo_dark": "apache-guacamole/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "argocd",
+    "category": "infrastructure",
+    "name": "Argo CD",
+    "homepage": "https://argoproj.github.io/cd/",
+    "source": "manual",
+    "icon_light": "argocd/icon_light.svg",
+    "icon_dark": "argocd/icon_dark.svg",
+    "logo_light": "argocd/logo_light.svg",
+    "logo_dark": "argocd/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "atlantis",
+    "category": "infrastructure",
+    "name": "Atlantis",
+    "homepage": "https://www.runatlantis.io",
+    "source": "manual",
+    "icon_light": "atlantis/icon_light.png",
+    "icon_dark": "atlantis/icon_dark.png",
+    "logo_light": "atlantis/logo_light.png",
+    "logo_dark": "atlantis/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "awx-tower",
+    "category": "infrastructure",
+    "name": "Red Hat Ansible Automation Platform / AWX",
+    "homepage": "https://www.redhat.com/en/technologies/management/ansible",
+    "source": "manual",
+    "icon_light": "awx-tower/icon_light.svg",
+    "icon_dark": "awx-tower/icon_dark.svg",
+    "logo_light": "awx-tower/logo_light.svg",
+    "logo_dark": "awx-tower/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "ch-ui",
+    "category": "infrastructure",
+    "name": "CH-UI",
+    "homepage": "https://ch-ui.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "ch-ui/icon_light.svg",
+    "icon_dark": "ch-ui/icon_dark.svg",
+    "logo_light": "ch-ui/logo_light.svg",
+    "logo_dark": "ch-ui/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "chatwoot",
+    "category": "infrastructure",
+    "name": "Chatwoot",
+    "homepage": "https://www.chatwoot.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/chatwoot.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "chatwoot/icon_light.svg",
+    "icon_dark": "chatwoot/icon_dark.svg",
+    "logo_light": "chatwoot/logo_light.svg",
+    "logo_dark": "chatwoot/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "coolify",
+    "category": "infrastructure",
+    "name": "Coolify",
+    "homepage": "https://coolify.io/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/coolify.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "coolify/icon_light.svg",
+    "icon_dark": "coolify/icon_dark.svg",
+    "logo_light": "coolify/logo_light.svg",
+    "logo_dark": "coolify/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "everpure-flasharray",
+    "category": "infrastructure",
+    "name": "Everpure FlashArray",
+    "homepage": "https://www.everpuredata.com/products/block-file-object-storage.html",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/pure-storage.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "everpure-flasharray/icon_light.svg",
+    "icon_dark": "everpure-flasharray/icon_dark.svg",
+    "logo_light": "everpure-flasharray/logo_light.svg",
+    "logo_dark": "everpure-flasharray/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "harbor",
+    "category": "infrastructure",
+    "name": "Harbor",
+    "homepage": "https://goharbor.io",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/harbor.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "harbor/icon_light.svg",
+    "icon_dark": "harbor/icon_dark.svg",
+    "logo_light": "harbor/logo_light.svg",
+    "logo_dark": "harbor/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "iis",
+    "category": "infrastructure",
+    "name": "IIS",
+    "homepage": "https://www.iis.net",
+    "source": "manual",
+    "icon_light": "iis/icon_light.svg",
+    "icon_dark": "iis/icon_dark.svg",
+    "logo_light": "iis/logo_light.svg",
+    "logo_dark": "iis/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "jfrog-artifactory",
+    "category": "infrastructure",
+    "name": "JFrog Artifactory",
+    "homepage": "https://jfrog.com/artifactory/",
+    "source": "manual",
+    "icon_light": "jfrog-artifactory/icon_light.svg",
+    "icon_dark": "jfrog-artifactory/icon_dark.svg",
+    "logo_light": "jfrog-artifactory/logo_light.svg",
+    "logo_dark": "jfrog-artifactory/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "keycloak",
+    "category": "infrastructure",
+    "name": "Keycloak",
+    "homepage": "https://www.keycloak.org",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/keycloak.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "keycloak/icon_light.svg",
+    "icon_dark": "keycloak/icon_dark.svg",
+    "logo_light": "keycloak/logo_light.svg",
+    "logo_dark": "keycloak/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "komodo",
+    "category": "infrastructure",
+    "name": "Komodo",
+    "homepage": "https://komo.do/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/komodo.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "komodo/icon_light.svg",
+    "icon_dark": "komodo/icon_dark.svg",
+    "logo_light": "komodo/logo_light.svg",
+    "logo_dark": "komodo/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "minio",
+    "category": "infrastructure",
+    "name": "MinIO",
+    "homepage": "https://www.min.io/",
+    "source": "manual",
+    "icon_light": "minio/icon_light.png",
+    "icon_dark": "minio/icon_dark.png",
+    "logo_light": "minio/logo_light.png",
+    "logo_dark": "minio/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "nexterm",
+    "category": "infrastructure",
+    "name": "Nexterm",
+    "homepage": "https://nexterm.dev/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/nexterm.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "nexterm/icon_light.svg",
+    "icon_dark": "nexterm/icon_dark.svg",
+    "logo_light": "nexterm/logo_light.svg",
+    "logo_dark": "nexterm/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "omni",
+    "category": "infrastructure",
+    "name": "Omni",
+    "homepage": "https://www.siderolabs.com/omni-for-kubernetes-cluster-management",
+    "source": "manual",
+    "icon_light": "omni/icon_light.png",
+    "icon_dark": "omni/icon_dark.png",
+    "logo_light": "omni/logo_light.png",
+    "logo_dark": "omni/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "osticket",
+    "category": "infrastructure",
+    "name": "osTicket",
+    "homepage": "https://osticket.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/osticket.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "osticket/icon_light.svg",
+    "icon_dark": "osticket/icon_dark.svg",
+    "logo_light": "osticket/logo_light.svg",
+    "logo_dark": "osticket/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "pgadmin",
+    "category": "infrastructure",
+    "name": "pgAdmin",
+    "homepage": "https://www.pgadmin.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/pgadmin.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "pgadmin/icon_light.svg",
+    "icon_dark": "pgadmin/icon_dark.svg",
+    "logo_light": "pgadmin/logo_light.svg",
+    "logo_dark": "pgadmin/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "phpipam",
+    "category": "infrastructure",
+    "name": "phpIPAM",
+    "homepage": "https://phpipam.net/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/phpipam.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "phpipam/icon_light.png",
+    "icon_dark": "phpipam/icon_dark.png",
+    "logo_light": "phpipam/logo_light.png",
+    "logo_dark": "phpipam/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": "no transparency"
+  },
+  {
+    "slug": "plesk",
+    "category": "infrastructure",
+    "name": "Plesk",
+    "homepage": "https://www.plesk.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/plesk.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "plesk/icon_light.svg",
+    "icon_dark": "plesk/icon_dark.svg",
+    "logo_light": "plesk/logo_light.svg",
+    "logo_dark": "plesk/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "postgresql",
+    "category": "infrastructure",
+    "name": "PostgreSQL",
+    "homepage": "https://www.postgresql.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/postgresql.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "postgresql/icon_light.svg",
+    "icon_dark": "postgresql/icon_dark.svg",
+    "logo_light": "postgresql/logo_light.svg",
+    "logo_dark": "postgresql/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "powerdns-admin",
+    "category": "infrastructure",
+    "name": "PowerDNS-Admin",
+    "homepage": "https://github.com/ngoduykhanh/PowerDNS-Admin",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/powerdns.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "powerdns-admin/icon_light.svg",
+    "icon_dark": "powerdns-admin/icon_dark.svg",
+    "logo_light": "powerdns-admin/logo_light.svg",
+    "logo_dark": "powerdns-admin/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "proftpd",
+    "category": "infrastructure",
+    "name": "ProFTPD",
+    "homepage": "http://www.proftpd.org/",
+    "source": "manual",
+    "icon_light": "proftpd/icon_light.png",
+    "icon_dark": "proftpd/icon_dark.png",
+    "logo_light": "proftpd/logo_light.png",
+    "logo_dark": "proftpd/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "qnap-nas",
+    "category": "infrastructure",
+    "name": "QNAP NAS",
+    "homepage": "https://www.qnap.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "qnap-nas/icon_light.png",
+    "icon_dark": "qnap-nas/icon_dark.png",
+    "logo_light": "qnap-nas/logo_light.png",
+    "logo_dark": "qnap-nas/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "rabbitmq",
+    "category": "infrastructure",
+    "name": "RabbitMQ",
+    "homepage": "https://www.rabbitmq.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/rabbitmq.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "rabbitmq/icon_light.svg",
+    "icon_dark": "rabbitmq/icon_dark.svg",
+    "logo_light": "rabbitmq/logo_light.svg",
+    "logo_dark": "rabbitmq/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "rustdesk-pro",
+    "category": "infrastructure",
+    "name": "RustDesk Server Pro",
+    "homepage": "https://rustdesk.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "rustdesk-pro/icon_light.svg",
+    "icon_dark": "rustdesk-pro/icon_dark.svg",
+    "logo_light": "rustdesk-pro/logo_light.svg",
+    "logo_dark": "rustdesk-pro/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "semaphore",
+    "category": "infrastructure",
+    "name": "Semaphore",
+    "homepage": "https://semaphoreui.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/semaphore-dark.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "semaphore/icon_light.svg",
+    "icon_dark": "semaphore/icon_dark.svg",
+    "logo_light": "semaphore/logo_light.svg",
+    "logo_dark": "semaphore/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "sssd",
+    "category": "infrastructure",
+    "name": "sssd",
+    "homepage": "https://sssd.io/",
+    "source": "manual",
+    "icon_light": "sssd/icon_light.svg",
+    "icon_dark": "sssd/icon_dark.svg",
+    "logo_light": "sssd/logo_light.svg",
+    "logo_dark": "sssd/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "synology-dsm",
+    "category": "infrastructure",
+    "name": "Synology DSM (DiskStation Manager)",
+    "homepage": "https://www.synology.com/en-global/dsm",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/synology-dsm.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "synology-dsm/icon_light.svg",
+    "icon_dark": "synology-dsm/icon_dark.svg",
+    "logo_light": "synology-dsm/logo_light.svg",
+    "logo_dark": "synology-dsm/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "termix",
+    "category": "infrastructure",
+    "name": "Termix",
+    "homepage": "https://termix.site/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/termix.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "termix/icon_light.png",
+    "icon_dark": "termix/icon_dark.png",
+    "logo_light": "termix/logo_light.png",
+    "logo_dark": "termix/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "terraform-cloud",
+    "category": "infrastructure",
+    "name": "Terraform Cloud",
+    "homepage": "https://terraform.io/cloud",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/hashicorp-terraform.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "terraform-cloud/icon_light.svg",
+    "icon_dark": "terraform-cloud/icon_dark.svg",
+    "logo_light": "terraform-cloud/logo_light.svg",
+    "logo_dark": "terraform-cloud/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "terrakube",
+    "category": "infrastructure",
+    "name": "Terrakube",
+    "homepage": "https://terrakube.io/",
+    "source": "manual",
+    "icon_light": "terrakube/icon_light.png",
+    "icon_dark": "terrakube/icon_dark.png",
+    "logo_light": "terrakube/logo_light.png",
+    "logo_dark": "terrakube/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "truecommand",
+    "category": "infrastructure",
+    "name": "TrueNAS TrueCommand",
+    "homepage": "https://www.truenas.com/truecommand/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/truecommand.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "truecommand/icon_light.svg",
+    "icon_dark": "truecommand/icon_dark.svg",
+    "logo_light": "truecommand/logo_light.svg",
+    "logo_dark": "truecommand/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "veeam-backup-replication",
+    "category": "infrastructure",
+    "name": "Veeam Backup & Replication",
+    "homepage": "https://www.veeam.com/products/veeam-data-platform/backup-recovery.html",
+    "source": "manual",
+    "icon_light": "veeam-backup-replication/icon_light.svg",
+    "icon_dark": "veeam-backup-replication/icon_dark.svg",
+    "logo_light": "veeam-backup-replication/logo_light.svg",
+    "logo_dark": "veeam-backup-replication/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "veeam-enterprise-manager",
+    "category": "infrastructure",
+    "name": "Veeam Enterprise Manager",
+    "homepage": "https://helpcenter.veeam.com/docs/backup/em/introduction.html",
+    "source": "manual",
+    "icon_light": "veeam-enterprise-manager/icon_light.svg",
+    "icon_dark": "veeam-enterprise-manager/icon_dark.svg",
+    "logo_light": "veeam-enterprise-manager/logo_light.svg",
+    "logo_dark": "veeam-enterprise-manager/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "zammad",
+    "category": "infrastructure",
+    "name": "Zammad",
+    "homepage": "https://zammad.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/zammad.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "zammad/icon_light.svg",
+    "icon_dark": "zammad/icon_dark.svg",
+    "logo_light": "zammad/logo_light.svg",
+    "logo_dark": "zammad/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "zendesk",
+    "category": "infrastructure",
+    "name": "Zendesk",
+    "homepage": "https://www.zendesk.com/",
+    "source": "manual",
+    "icon_light": "zendesk/icon_light.svg",
+    "icon_dark": "zendesk/icon_dark.svg",
+    "logo_light": "zendesk/logo_light.svg",
+    "logo_dark": "zendesk/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "zot",
+    "category": "infrastructure",
+    "name": "zot",
+    "homepage": "https://zotregistry.dev",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/zot-registry.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "zot/icon_light.svg",
+    "icon_dark": "zot/icon_dark.svg",
+    "logo_light": "zot/logo_light.svg",
+    "logo_dark": "zot/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "absorb-lms",
+    "category": "learning",
+    "name": "Absorb LMS",
+    "homepage": "https://www.absorblms.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "absorb-lms/icon_light.png",
+    "icon_dark": "absorb-lms/icon_dark.png",
+    "logo_light": "absorb-lms/logo_light.svg",
+    "logo_dark": "absorb-lms/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": "no transparency; icon_light upscaled 1.5x from 155x169"
+  },
+  {
+    "slug": "splunk-enterprise",
+    "category": "log-forwarding monitoring",
+    "name": "Splunk Enterprise forwarding",
+    "homepage": "https://www.splunk.com/en_us/products/splunk-enterprise.html",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/splunk.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "splunk-enterprise/icon_light.svg",
+    "icon_dark": "splunk-enterprise/icon_dark.svg",
+    "logo_light": "splunk-enterprise/logo_light.svg",
+    "logo_dark": "splunk-enterprise/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "audiobookshelf",
+    "category": "media",
+    "name": "Audiobookshelf",
+    "homepage": "https://audiobookshelf.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/audiobookshelf.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "audiobookshelf/icon_light.svg",
+    "icon_dark": "audiobookshelf/icon_dark.svg",
+    "logo_light": "audiobookshelf/logo_light.svg",
+    "logo_dark": "audiobookshelf/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "calibre-web",
+    "category": "media",
+    "name": "Calibre-Web",
+    "homepage": "https://github.com/janeczku/calibre-web",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/calibre-web.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "calibre-web/icon_light.svg",
+    "icon_dark": "calibre-web/icon_dark.svg",
+    "logo_light": "calibre-web/logo_light.svg",
+    "logo_dark": "calibre-web/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "emby",
+    "category": "media",
+    "name": "Emby",
+    "homepage": "https://emby.media/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/emby.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "emby/icon_light.svg",
+    "icon_dark": "emby/icon_dark.svg",
+    "logo_light": "emby/logo_light.svg",
+    "logo_dark": "emby/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "freshrss",
+    "category": "media",
+    "name": "FreshRSS",
+    "homepage": "https://freshrss.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/freshrss.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "freshrss/icon_light.svg",
+    "icon_dark": "freshrss/icon_dark.svg",
+    "logo_light": "freshrss/logo_light.svg",
+    "logo_dark": "freshrss/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "immich",
+    "category": "media",
+    "name": "Immich",
+    "homepage": "https://immich.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/immich.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "immich/icon_light.svg",
+    "icon_dark": "immich/icon_dark.svg",
+    "logo_light": "immich/logo_light.svg",
+    "logo_dark": "immich/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "ironclad",
+    "category": "media",
+    "name": "Ironclad",
+    "homepage": "https://ironcladapp.com/",
+    "source": "manual",
+    "icon_light": "ironclad/icon_light.svg",
+    "icon_dark": "ironclad/icon_dark.svg",
+    "logo_light": "ironclad/logo_light.svg",
+    "logo_dark": "ironclad/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "jellyfin",
+    "category": "media",
+    "name": "Jellyfin",
+    "homepage": "https://jellyfin.org",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/jellyfin.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "jellyfin/icon_light.svg",
+    "icon_dark": "jellyfin/icon_dark.svg",
+    "logo_light": "jellyfin/logo_light.svg",
+    "logo_dark": "jellyfin/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "kavita",
+    "category": "media",
+    "name": "Kavita",
+    "homepage": "https://www.kavitareader.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/kavita.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "kavita/icon_light.svg",
+    "icon_dark": "kavita/icon_dark.svg",
+    "logo_light": "kavita/logo_light.svg",
+    "logo_dark": "kavita/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "komga",
+    "category": "media",
+    "name": "Komga",
+    "homepage": "https://komga.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/komga.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "komga/icon_light.svg",
+    "icon_dark": "komga/icon_dark.svg",
+    "logo_light": "komga/logo_light.svg",
+    "logo_dark": "komga/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "maintainerr",
+    "category": "media",
+    "name": "Maintainerr",
+    "homepage": "https://maintainerr.info/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/maintainerr.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "maintainerr/icon_light.svg",
+    "icon_dark": "maintainerr/icon_dark.svg",
+    "logo_light": "maintainerr/logo_light.svg",
+    "logo_dark": "maintainerr/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "miniflux",
+    "category": "media",
+    "name": "Miniflux",
+    "homepage": "https://miniflux.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/miniflux.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "miniflux/icon_light.svg",
+    "icon_dark": "miniflux/icon_dark.svg",
+    "logo_light": "miniflux/logo_light.svg",
+    "logo_dark": "miniflux/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "photoprism",
+    "category": "media",
+    "name": "PhotoPrism",
+    "homepage": "https://www.photoprism.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/photoprism.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "photoprism/icon_light.svg",
+    "icon_dark": "photoprism/icon_dark.svg",
+    "logo_light": "photoprism/logo_light.svg",
+    "logo_dark": "photoprism/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "radarr",
+    "category": "media",
+    "name": "Radarr",
+    "homepage": "https://radarr.video/",
+    "source": "manual",
+    "icon_light": "radarr/icon_light.svg",
+    "icon_dark": "radarr/icon_dark.svg",
+    "logo_light": "radarr/logo_light.svg",
+    "logo_dark": "radarr/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "seafile",
+    "category": "media",
+    "name": "Seafile",
+    "homepage": "https://seafile.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/seafile.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "seafile/icon_light.svg",
+    "icon_dark": "seafile/icon_dark.svg",
+    "logo_light": "seafile/logo_light.svg",
+    "logo_dark": "seafile/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "seerr",
+    "category": "media",
+    "name": "Seerr",
+    "homepage": "https://seerr.dev/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/seerr.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "seerr/icon_light.svg",
+    "icon_dark": "seerr/icon_dark.svg",
+    "logo_light": "seerr/logo_light.svg",
+    "logo_dark": "seerr/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "snapotter",
+    "category": "media",
+    "name": "SnapOtter",
+    "homepage": "https://snapotter.com/",
+    "source": "manual",
+    "icon_light": "snapotter/icon_light.png",
+    "icon_dark": "snapotter/icon_dark.png",
+    "logo_light": "snapotter/logo_light.png",
+    "logo_dark": "snapotter/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "sonarr",
+    "category": "media",
+    "name": "Sonarr",
+    "homepage": "https://sonarr.tv/",
+    "source": "manual",
+    "icon_light": "sonarr/icon_light.svg",
+    "icon_dark": "sonarr/icon_dark.svg",
+    "logo_light": "sonarr/logo_light.svg",
+    "logo_dark": "sonarr/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "tautulli",
+    "category": "media",
+    "name": "Tautulli",
+    "homepage": "https://tautulli.com/",
+    "source": "manual",
+    "icon_light": "tautulli/icon_light.svg",
+    "icon_dark": "tautulli/icon_dark.svg",
+    "logo_light": "tautulli/logo_light.svg",
+    "logo_dark": "tautulli/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "actual-budget",
+    "category": "miscellaneous",
+    "name": "Actual Budget",
+    "homepage": "https://actualbudget.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/actual-budget.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "actual-budget/icon_light.svg",
+    "icon_dark": "actual-budget/icon_dark.svg",
+    "logo_light": "actual-budget/logo_light.svg",
+    "logo_dark": "actual-budget/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "adventurelog",
+    "category": "miscellaneous",
+    "name": "AdventureLog",
+    "homepage": "https://adventurelog.app/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/adventure-log.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "adventurelog/icon_light.svg",
+    "icon_dark": "adventurelog/icon_dark.svg",
+    "logo_light": "adventurelog/logo_light.svg",
+    "logo_dark": "adventurelog/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "amazon-business",
+    "category": "miscellaneous",
+    "name": "Amazon Business",
+    "homepage": "https://business.amazon.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "amazon-business/icon_light.svg",
+    "icon_dark": "amazon-business/icon_dark.svg",
+    "logo_light": "amazon-business/logo_light.svg",
+    "logo_dark": "amazon-business/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "ezbookkeeping",
+    "category": "miscellaneous",
+    "name": "ezBookkeeping",
+    "homepage": "https://ezbookkeeping.mayswind.net/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/ezbookkeeping.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "ezbookkeeping/icon_light.png",
+    "icon_dark": "ezbookkeeping/icon_dark.png",
+    "logo_light": "ezbookkeeping/logo_light.png",
+    "logo_dark": "ezbookkeeping/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "filerise",
+    "category": "miscellaneous",
+    "name": "FileRise",
+    "homepage": "https://filerise.net/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/filerise.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "filerise/icon_light.png",
+    "icon_dark": "filerise/icon_dark.png",
+    "logo_light": "filerise/logo_light.png",
+    "logo_dark": "filerise/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "home-assistant",
+    "category": "miscellaneous",
+    "name": "Home Assistant",
+    "homepage": "https://www.home-assistant.io/",
+    "source": "manual",
+    "icon_light": "home-assistant/icon_light.svg",
+    "icon_dark": "home-assistant/icon_dark.svg",
+    "logo_light": "home-assistant/logo_light.svg",
+    "logo_dark": "home-assistant/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "open-webui",
+    "category": "miscellaneous",
+    "name": "Open WebUI",
+    "homepage": "https://openwebui.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/open-webui.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "open-webui/icon_light.svg",
+    "icon_dark": "open-webui/icon_dark.svg",
+    "logo_light": "open-webui/logo_light.svg",
+    "logo_dark": "open-webui/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "sure",
+    "category": "miscellaneous",
+    "name": "Sure",
+    "homepage": "https://sure.am/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/sure.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "sure/icon_light.svg",
+    "icon_dark": "sure/icon_dark.svg",
+    "logo_light": "sure/logo_light.svg",
+    "logo_dark": "sure/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "wallos",
+    "category": "miscellaneous",
+    "name": "Wallos",
+    "homepage": "https://wallosapp.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/wallos.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "wallos/icon_light.png",
+    "icon_dark": "wallos/icon_dark.png",
+    "logo_light": "wallos/logo_light.png",
+    "logo_dark": "wallos/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "zipline",
+    "category": "miscellaneous",
+    "name": "Zipline",
+    "homepage": "https://zipline.diced.sh/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/zipline.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "zipline/icon_light.svg",
+    "icon_dark": "zipline/icon_dark.svg",
+    "logo_light": "zipline/logo_light.svg",
+    "logo_dark": "zipline/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "beszel",
+    "category": "monitoring",
+    "name": "Beszel",
+    "homepage": "https://beszel.dev/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/beszel.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "beszel/icon_light.svg",
+    "icon_dark": "beszel/icon_dark.svg",
+    "logo_light": "beszel/logo_light.svg",
+    "logo_dark": "beszel/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "chronograf",
+    "category": "monitoring",
+    "name": "Chronograf",
+    "homepage": "https://www.influxdata.com/time-series-platform/chronograf/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/chronograf.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "chronograf/icon_light.png",
+    "icon_dark": "chronograf/icon_dark.png",
+    "logo_light": "chronograf/logo_light.png",
+    "logo_dark": "chronograf/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "datadog",
+    "category": "monitoring",
+    "name": "Datadog",
+    "homepage": "https://www.datadoghq.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/datadog.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "datadog/icon_light.svg",
+    "icon_dark": "datadog/icon_dark.svg",
+    "logo_light": "datadog/logo_light.svg",
+    "logo_dark": "datadog/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "dozzle",
+    "category": "monitoring",
+    "name": "Dozzle",
+    "homepage": "https://dozzle.dev/guide/what-is-dozzle",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/dozzle.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "dozzle/icon_light.svg",
+    "icon_dark": "dozzle/icon_dark.svg",
+    "logo_light": "dozzle/logo_light.svg",
+    "logo_dark": "dozzle/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "fortianalyzer",
+    "category": "monitoring",
+    "name": "FortiAnalyzer",
+    "homepage": "https://www.fortinet.com/products/management/fortianalyzer",
+    "source": "manual",
+    "icon_light": "fortianalyzer/icon_light.svg",
+    "icon_dark": "fortianalyzer/icon_dark.svg",
+    "logo_light": "fortianalyzer/logo_light.svg",
+    "logo_dark": "fortianalyzer/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "gatus",
+    "category": "monitoring",
+    "name": "Gatus",
+    "homepage": "https://gatus.io/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/gatus.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "gatus/icon_light.svg",
+    "icon_dark": "gatus/icon_dark.svg",
+    "logo_light": "gatus/logo_light.svg",
+    "logo_dark": "gatus/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "glitchtip",
+    "category": "monitoring",
+    "name": "GlitchTip",
+    "homepage": "https://glitchtip.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/glitchtip.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "glitchtip/icon_light.svg",
+    "icon_dark": "glitchtip/icon_dark.svg",
+    "logo_light": "glitchtip/logo_light.svg",
+    "logo_dark": "glitchtip/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "gotify",
+    "category": "monitoring",
+    "name": "Gotify",
+    "homepage": "https://gotify.net/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/gotify.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "gotify/icon_light.svg",
+    "icon_dark": "gotify/icon_dark.svg",
+    "logo_light": "gotify/logo_light.svg",
+    "logo_dark": "gotify/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "grafana",
+    "category": "monitoring",
+    "name": "Grafana",
+    "homepage": "https://grafana.com/",
+    "source": "manual",
+    "icon_light": "grafana/icon_light.svg",
+    "icon_dark": "grafana/icon_dark.svg",
+    "logo_light": "grafana/logo_light.svg",
+    "logo_dark": "grafana/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "icinga",
+    "category": "monitoring",
+    "name": "Icinga Web 2",
+    "homepage": "https://icinga.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/icinga.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "icinga/icon_light.svg",
+    "icon_dark": "icinga/icon_dark.svg",
+    "logo_light": "icinga/logo_light.svg",
+    "logo_dark": "icinga/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "kibana",
+    "category": "monitoring",
+    "name": "Kibana",
+    "homepage": "https://www.elastic.co/kibana",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/kibana.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "kibana/icon_light.svg",
+    "icon_dark": "kibana/icon_dark.svg",
+    "logo_light": "kibana/logo_light.svg",
+    "logo_dark": "kibana/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "observium",
+    "category": "monitoring",
+    "name": "Observium",
+    "homepage": "https://observium.org",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/observium.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "observium/icon_light.png",
+    "icon_dark": "observium/icon_dark.png",
+    "logo_light": "observium/logo_light.png",
+    "logo_dark": "observium/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "oneuptime",
+    "category": "monitoring",
+    "name": "OneUptime",
+    "homepage": "https://oneuptime.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/oneuptime.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "oneuptime/icon_light.svg",
+    "icon_dark": "oneuptime/icon_dark.svg",
+    "logo_light": "oneuptime/logo_light.svg",
+    "logo_dark": "oneuptime/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "openobserve",
+    "category": "monitoring",
+    "name": "OpenObserve",
+    "homepage": "https://openobserve.ai/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/open-observe.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "openobserve/icon_light.svg",
+    "icon_dark": "openobserve/icon_dark.svg",
+    "logo_light": "openobserve/logo_light.svg",
+    "logo_dark": "openobserve/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "opensearch",
+    "category": "monitoring",
+    "name": "OpenSearch",
+    "homepage": "https://opensearch.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/opensearch.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "opensearch/icon_light.svg",
+    "icon_dark": "opensearch/icon_dark.svg",
+    "logo_light": "opensearch/logo_light.svg",
+    "logo_dark": "opensearch/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "posthog",
+    "category": "monitoring",
+    "name": "PostHog",
+    "homepage": "https://posthog.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/posthog.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "posthog/icon_light.svg",
+    "icon_dark": "posthog/icon_dark.svg",
+    "logo_light": "posthog/logo_light.svg",
+    "logo_dark": "posthog/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "pulse",
+    "category": "monitoring",
+    "name": "Pulse",
+    "homepage": "https://github.com/rcourtman/Pulse",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/pulse.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "pulse/icon_light.svg",
+    "icon_dark": "pulse/icon_dark.svg",
+    "logo_light": "pulse/logo_light.svg",
+    "logo_dark": "pulse/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "sentry",
+    "category": "monitoring",
+    "name": "Sentry",
+    "homepage": "https://sentry.io",
+    "source": "manual",
+    "icon_light": "sentry/icon_light.svg",
+    "icon_dark": "sentry/icon_dark.svg",
+    "logo_light": "sentry/logo_light.svg",
+    "logo_dark": "sentry/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "ubuntu-landscape",
+    "category": "monitoring",
+    "name": "Ubuntu Landscape",
+    "homepage": "https://ubuntu.com/landscape",
+    "source": "manual",
+    "icon_light": "ubuntu-landscape/icon_light.svg",
+    "icon_dark": "ubuntu-landscape/icon_dark.svg",
+    "logo_light": "ubuntu-landscape/logo_light.svg",
+    "logo_dark": "ubuntu-landscape/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "uptime-kuma",
+    "category": "monitoring",
+    "name": "Uptime Kuma",
+    "homepage": "https://uptime.kuma.pet/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/uptime-kuma.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "uptime-kuma/icon_light.svg",
+    "icon_dark": "uptime-kuma/icon_dark.svg",
+    "logo_light": "uptime-kuma/logo_light.svg",
+    "logo_dark": "uptime-kuma/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "wazuh",
+    "category": "monitoring",
+    "name": "Wazuh",
+    "homepage": "https://wazuh.com/",
+    "source": "manual",
+    "icon_light": "wazuh/icon_light.svg",
+    "icon_dark": "wazuh/icon_dark.svg",
+    "logo_light": "wazuh/logo_light.png",
+    "logo_dark": "wazuh/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "whats-up-docker",
+    "category": "monitoring",
+    "name": "What's Up Docker",
+    "homepage": "https://getwud.github.io/wud/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/whats-up-docker.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "whats-up-docker/icon_light.svg",
+    "icon_dark": "whats-up-docker/icon_dark.svg",
+    "logo_light": "whats-up-docker/logo_light.svg",
+    "logo_dark": "whats-up-docker/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "zabbix",
+    "category": "monitoring",
+    "name": "Zabbix",
+    "homepage": "https://www.zabbix.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/zabbix.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "zabbix/icon_light.svg",
+    "icon_dark": "zabbix/icon_dark.svg",
+    "logo_light": "zabbix/logo_light.svg",
+    "logo_dark": "zabbix/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "aruba-orchestrator",
+    "category": "networking",
+    "name": "Aruba Orchestrator",
+    "homepage": "https://www.hpe.com/us/en/aruba-edgeconnect-sd-wan.html",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/aruba.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "aruba-orchestrator/icon_light.svg",
+    "icon_dark": "aruba-orchestrator/icon_dark.svg",
+    "logo_light": "aruba-orchestrator/logo_light.svg",
+    "logo_dark": "aruba-orchestrator/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "cisco-fmc",
+    "category": "networking",
+    "name": "Cisco Secure FMC",
+    "homepage": "https://www.cisco.com/site/us/en/products/security/firewalls/secure-firewall-management-center/index.html",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/cisco.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "cisco-fmc/icon_light.svg",
+    "icon_dark": "cisco-fmc/icon_dark.svg",
+    "logo_light": "cisco-fmc/logo_light.svg",
+    "logo_dark": "cisco-fmc/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "cisco-modeling-labs",
+    "category": "networking",
+    "name": "Cisco Modeling Labs",
+    "homepage": "https://www.cisco.com/site/us/en/learn/training-certifications/training/modeling-labs/index.html",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/cisco.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "cisco-modeling-labs/icon_light.svg",
+    "icon_dark": "cisco-modeling-labs/icon_dark.svg",
+    "logo_light": "cisco-modeling-labs/logo_light.svg",
+    "logo_dark": "cisco-modeling-labs/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "firezone",
+    "category": "networking",
+    "name": "Firezone",
+    "homepage": "https://www.firezone.dev",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "firezone/icon_light.svg",
+    "icon_dark": "firezone/icon_dark.svg",
+    "logo_light": "firezone/logo_light.svg",
+    "logo_dark": "firezone/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "fortigate-admin",
+    "category": "networking",
+    "name": "FortiGate Admin Login",
+    "homepage": "https://www.fortinet.com/products/next-generation-firewall",
+    "source": "manual",
+    "icon_light": "fortigate-admin/icon_light.svg",
+    "icon_dark": "fortigate-admin/icon_dark.svg",
+    "logo_light": "fortigate-admin/logo_light.svg",
+    "logo_dark": "fortigate-admin/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "fortigate-ssl",
+    "category": "networking",
+    "name": "FortiGate SSL VPN",
+    "homepage": "https://www.fortinet.com/products/next-generation-firewall",
+    "source": "manual",
+    "icon_light": "fortigate-ssl/icon_light.svg",
+    "icon_dark": "fortigate-ssl/icon_dark.svg",
+    "logo_light": "fortigate-ssl/logo_light.svg",
+    "logo_dark": "fortigate-ssl/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "fortimanager",
+    "category": "networking",
+    "name": "FortiManager",
+    "homepage": "https://www.fortinet.com/products/management/fortimanager",
+    "source": "manual",
+    "icon_light": "fortimanager/icon_light.svg",
+    "icon_dark": "fortimanager/icon_dark.svg",
+    "logo_light": "fortimanager/logo_light.svg",
+    "logo_dark": "fortimanager/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "globalprotect",
+    "category": "networking",
+    "name": "GlobalProtect",
+    "homepage": "https://www.paloaltonetworks.com/sase/globalprotect",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/palo-alto.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "globalprotect/icon_light.svg",
+    "icon_dark": "globalprotect/icon_dark.svg",
+    "logo_light": "globalprotect/logo_light.svg",
+    "logo_dark": "globalprotect/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "gravity",
+    "category": "networking",
+    "name": "Gravity",
+    "homepage": "https://gravity.beryju.io/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/gravity.png",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "gravity/icon_light.png",
+    "icon_dark": "gravity/icon_dark.png",
+    "logo_light": "gravity/logo_light.png",
+    "logo_dark": "gravity/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "headscale",
+    "category": "networking",
+    "name": "Headscale",
+    "homepage": "https://headscale.net",
+    "source": "manual",
+    "icon_light": "headscale/icon_light.svg",
+    "icon_dark": "headscale/icon_dark.svg",
+    "logo_light": "headscale/logo_light.svg",
+    "logo_dark": "headscale/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "hoop.dev",
+    "category": "networking",
+    "name": "Hoop.dev",
+    "homepage": "https://hoop.dev",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "hoop.dev/icon_light.svg",
+    "icon_dark": "hoop.dev/icon_dark.svg",
+    "logo_light": "hoop.dev/logo_light.svg",
+    "logo_dark": "hoop.dev/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "netbird",
+    "category": "networking",
+    "name": "NetBird",
+    "homepage": "https://netbird.io",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/netbird.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "netbird/icon_light.svg",
+    "icon_dark": "netbird/icon_dark.svg",
+    "logo_light": "netbird/logo_light.svg",
+    "logo_dark": "netbird/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "omada-controller",
+    "category": "networking",
+    "name": "Omada Controller",
+    "homepage": "https://www.omadanetworks.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/omada.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "omada-controller/icon_light.svg",
+    "icon_dark": "omada-controller/icon_dark.svg",
+    "logo_light": "omada-controller/logo_light.svg",
+    "logo_dark": "omada-controller/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "opnsense",
+    "category": "networking",
+    "name": "OPNsense",
+    "homepage": "https://opnsense.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/opnsense.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "opnsense/icon_light.svg",
+    "icon_dark": "opnsense/icon_dark.svg",
+    "logo_light": "opnsense/logo_light.svg",
+    "logo_dark": "opnsense/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "palo-alto-ngfw",
+    "category": "networking",
+    "name": "Palo Alto Networks NGFW",
+    "homepage": "https://www.paloaltonetworks.com/network-security/next-generation-firewall",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/palo-alto.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "palo-alto-ngfw/icon_light.svg",
+    "icon_dark": "palo-alto-ngfw/icon_dark.svg",
+    "logo_light": "palo-alto-ngfw/logo_light.svg",
+    "logo_dark": "palo-alto-ngfw/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "pangolin",
+    "category": "networking",
+    "name": "Pangolin",
+    "homepage": "https://pangolin.net",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/pangolin.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "pangolin/icon_light.svg",
+    "icon_dark": "pangolin/icon_dark.svg",
+    "logo_light": "pangolin/logo_light.svg",
+    "logo_dark": "pangolin/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "pfsense",
+    "category": "networking",
+    "name": "pfSense",
+    "homepage": "https://www.pfsense.org/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/pfsense.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "pfsense/icon_light.svg",
+    "icon_dark": "pfsense/icon_dark.svg",
+    "logo_light": "pfsense/logo_light.svg",
+    "logo_dark": "pfsense/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "tailscale",
+    "category": "networking",
+    "name": "Tailscale",
+    "homepage": "https://tailscale.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/tailscale.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "tailscale/icon_light.svg",
+    "icon_dark": "tailscale/icon_dark.svg",
+    "logo_light": "tailscale/logo_light.svg",
+    "logo_dark": "tailscale/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "technitium",
+    "category": "networking",
+    "name": "Technitium DNS",
+    "homepage": "https://technitium.com/dns/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/technitium.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "technitium/icon_light.svg",
+    "icon_dark": "technitium/icon_dark.svg",
+    "logo_light": "technitium/logo_light.svg",
+    "logo_dark": "technitium/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "wg-easy",
+    "category": "networking",
+    "name": "wg-easy",
+    "homepage": "https://wg-easy.github.io/wg-easy/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/wireguard.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "wg-easy/icon_light.svg",
+    "icon_dark": "wg-easy/icon_dark.svg",
+    "logo_light": "wg-easy/logo_light.svg",
+    "logo_dark": "wg-easy/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "aisix-ai-gateway",
+    "category": "platforms",
+    "name": "AISIX AI Gateway",
+    "homepage": "https://api7.ai/ai-gateway",
+    "source": "manual",
+    "icon_light": "aisix-ai-gateway/icon_light.png",
+    "icon_dark": "aisix-ai-gateway/icon_dark.png",
+    "logo_light": "aisix-ai-gateway/logo_light.png",
+    "logo_dark": "aisix-ai-gateway/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "anthropic-workload-identity-federation",
+    "category": "platforms",
+    "name": "Anthropic Workload Identity Federation",
+    "homepage": "https://platform.claude.com/docs/en/manage-claude/workload-identity-federation",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "anthropic-workload-identity-federation/icon_light.svg",
+    "icon_dark": "anthropic-workload-identity-federation/icon_dark.svg",
+    "logo_light": "anthropic-workload-identity-federation/logo_light.svg",
+    "logo_dark": "anthropic-workload-identity-federation/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "anthropic",
+    "category": "platforms",
+    "name": "Anthropic",
+    "homepage": "https://www.anthropic.com",
+    "source": "manual",
+    "icon_light": "anthropic/icon_light.svg",
+    "icon_dark": "anthropic/icon_dark.svg",
+    "logo_light": "anthropic/logo_light.svg",
+    "logo_dark": "anthropic/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "appsmith",
+    "category": "platforms",
+    "name": "Appsmith",
+    "homepage": "https://www.appsmith.com/",
+    "source": "simple-icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons/appsmith.svg",
+    "license": "CC0-1.0 (collection); trademark of owner",
+    "guidelines": "",
+    "brand_hex": "2A2F3D",
+    "icon_light": "appsmith/icon_light.svg",
+    "icon_dark": "appsmith/icon_dark.svg",
+    "logo_light": "appsmith/logo_light.svg",
+    "logo_dark": "appsmith/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "atlassian",
+    "category": "platforms",
+    "name": "Atlassian Cloud",
+    "homepage": "https://www.atlassian.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/atlassian.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "atlassian/icon_light.svg",
+    "icon_dark": "atlassian/icon_dark.svg",
+    "logo_light": "atlassian/logo_light.svg",
+    "logo_dark": "atlassian/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "auth0",
+    "category": "platforms",
+    "name": "Auth0",
+    "homepage": "https://auth0.com",
+    "source": "simple-icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons/auth0.svg",
+    "license": "CC0-1.0 (collection); trademark of owner",
+    "guidelines": "",
+    "brand_hex": "EB5424",
+    "icon_light": "auth0/icon_light.svg",
+    "icon_dark": "auth0/icon_dark.svg",
+    "logo_light": "auth0/logo_light.svg",
+    "logo_dark": "auth0/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "box",
+    "category": "platforms",
+    "name": "Box",
+    "homepage": "https://www.box.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/box.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "box/icon_light.svg",
+    "icon_dark": "box/icon_dark.svg",
+    "logo_light": "box/logo_light.svg",
+    "logo_dark": "box/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "budibase",
+    "category": "platforms",
+    "name": "Budibase",
+    "homepage": "https://github.com/Budibase/budibase",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/budibase.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "budibase/icon_light.svg",
+    "icon_dark": "budibase/icon_dark.svg",
+    "logo_light": "budibase/logo_light.svg",
+    "logo_dark": "budibase/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "cloudflare",
+    "category": "platforms",
+    "name": "Cloudflare",
+    "homepage": "https://www.cloudflare.com/",
+    "source": "manual",
+    "icon_light": "cloudflare/icon_light.svg",
+    "icon_dark": "cloudflare/icon_dark.svg",
+    "logo_light": "cloudflare/logo_light.png",
+    "logo_dark": "cloudflare/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "directus",
+    "category": "platforms",
+    "name": "Directus",
+    "homepage": "https://directus.io/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/directus.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "directus/icon_light.svg",
+    "icon_dark": "directus/icon_dark.svg",
+    "logo_light": "directus/logo_light.svg",
+    "logo_dark": "directus/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "docker-platforms",
+    "category": "platforms",
+    "name": "Docker Platforms",
+    "homepage": "https://www.docker.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/docker.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "docker-platforms/icon_light.svg",
+    "icon_dark": "docker-platforms/icon_dark.png",
+    "logo_light": "docker-platforms/logo_light.svg",
+    "logo_dark": "docker-platforms/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "drupal",
+    "category": "platforms",
+    "name": "Drupal",
+    "homepage": "https://en.wikipedia.org/wiki/Drupal",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/drupal.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "drupal/icon_light.svg",
+    "icon_dark": "drupal/icon_dark.svg",
+    "logo_light": "drupal/logo_light.svg",
+    "logo_dark": "drupal/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "elastic-cloud",
+    "category": "platforms",
+    "name": "Elastic Cloud",
+    "homepage": "https://www.elastic.co/cloud",
+    "source": "simple-icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons/elasticcloud.svg",
+    "license": "CC0-1.0 (collection); trademark of owner",
+    "guidelines": "",
+    "brand_hex": "005571",
+    "icon_light": "elastic-cloud/icon_light.svg",
+    "icon_dark": "elastic-cloud/icon_dark.svg",
+    "logo_light": "elastic-cloud/logo_light.svg",
+    "logo_dark": "elastic-cloud/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "figma",
+    "category": "platforms",
+    "name": "Figma",
+    "homepage": "https://www.figma.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/figma.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "figma/icon_light.svg",
+    "icon_dark": "figma/icon_dark.svg",
+    "logo_light": "figma/logo_light.svg",
+    "logo_dark": "figma/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "hubspot",
+    "category": "platforms",
+    "name": "HubSpot",
+    "homepage": "https://www.hubspot.com/",
+    "source": "simple-icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons/hubspot.svg",
+    "license": "CC0-1.0 (collection); trademark of owner",
+    "guidelines": "https://www.hubspot.com/style-guide",
+    "brand_hex": "FF7A59",
+    "icon_light": "hubspot/icon_light.svg",
+    "icon_dark": "hubspot/icon_dark.svg",
+    "logo_light": "hubspot/logo_light.svg",
+    "logo_dark": "hubspot/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "microsoft-saml",
+    "category": "platforms",
+    "name": "Microsoft 365 (SAML)",
+    "homepage": "https://microsoft365.com/",
+    "source": "manual",
+    "icon_light": "microsoft-saml/icon_light.svg",
+    "icon_dark": "microsoft-saml/icon_dark.svg",
+    "logo_light": "microsoft-saml/logo_light.svg",
+    "logo_dark": "microsoft-saml/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "microsoft-ws-federation",
+    "category": "platforms",
+    "name": "Microsoft 365 (WS-Federation)",
+    "homepage": "https://www.microsoft.com/microsoft-365",
+    "source": "manual",
+    "icon_light": "microsoft-ws-federation/icon_light.svg",
+    "icon_dark": "microsoft-ws-federation/icon_dark.svg",
+    "logo_light": "microsoft-ws-federation/logo_light.svg",
+    "logo_dark": "microsoft-ws-federation/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "personio",
+    "category": "platforms",
+    "name": "Personio",
+    "homepage": "https://www.personio.com/",
+    "source": "simple-icons",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons/personio.svg",
+    "license": "CC0-1.0 (collection); trademark of owner",
+    "guidelines": "",
+    "brand_hex": "000000",
+    "icon_light": "personio/icon_light.svg",
+    "icon_dark": "personio/icon_dark.svg",
+    "logo_light": "personio/logo_light.svg",
+    "logo_dark": "personio/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "pingone",
+    "category": "platforms",
+    "name": "PingOne",
+    "homepage": "https://www.pingidentity.com",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "pingone/icon_light.png",
+    "icon_dark": "pingone/icon_dark.png",
+    "logo_light": "pingone/logo_light.svg",
+    "logo_dark": "pingone/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": "no transparency; icon_light upscaled 1.7x from 150x106"
+  },
+  {
+    "slug": "pocketbase",
+    "category": "platforms",
+    "name": "PocketBase",
+    "homepage": "https://pocketbase.io",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/pocketbase-dark.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "pocketbase/icon_light.svg",
+    "icon_dark": "pocketbase/icon_dark.svg",
+    "logo_light": "pocketbase/logo_light.svg",
+    "logo_dark": "pocketbase/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "productive",
+    "category": "platforms",
+    "name": "Productive",
+    "homepage": "https://productive.io/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "productive/icon_light.png",
+    "icon_dark": "productive/icon_dark.png",
+    "logo_light": "productive/logo_light.png",
+    "logo_dark": "productive/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "salesforce",
+    "category": "platforms",
+    "name": "Salesforce",
+    "homepage": "https://salesforce.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/salesforce-dark.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "salesforce/icon_light.svg",
+    "icon_dark": "salesforce/icon_dark.svg",
+    "logo_light": "salesforce/logo_light.svg",
+    "logo_dark": "salesforce/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "stripe",
+    "category": "platforms",
+    "name": "Stripe",
+    "homepage": "https://stripe.com",
+    "source": "manual",
+    "icon_light": "stripe/icon_light.svg",
+    "icon_dark": "stripe/icon_dark.svg",
+    "logo_light": "stripe/logo_light.svg",
+    "logo_dark": "stripe/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "tooljet",
+    "category": "platforms",
+    "name": "ToolJet",
+    "homepage": "https://tooljet.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/tooljet-dark.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "tooljet/icon_light.svg",
+    "icon_dark": "tooljet/icon_dark.svg",
+    "logo_light": "tooljet/logo_light.svg",
+    "logo_dark": "tooljet/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "vercel",
+    "category": "platforms",
+    "name": "Vercel",
+    "homepage": "https://vercel.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/vercel.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "vercel/icon_light.svg",
+    "icon_dark": "vercel/icon_dark.svg",
+    "logo_light": "vercel/logo_light.svg",
+    "logo_dark": "vercel/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "wordpress",
+    "category": "platforms",
+    "name": "WordPress",
+    "homepage": "https://wordpress.org/",
+    "source": "manual",
+    "icon_light": "wordpress/icon_light.png",
+    "icon_dark": "wordpress/icon_dark.png",
+    "logo_light": "wordpress/logo_light.png",
+    "logo_dark": "wordpress/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "zoho",
+    "category": "platforms",
+    "name": "Zoho",
+    "homepage": "https://www.zoho.com",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/zoho.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "zoho/icon_light.svg",
+    "icon_dark": "zoho/icon_dark.svg",
+    "logo_light": "zoho/logo_light.svg",
+    "logo_dark": "zoho/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "1password",
+    "category": "security",
+    "name": "1Password",
+    "homepage": "https://1password.com/",
+    "source": "manual",
+    "icon_light": "1password/icon_light.png",
+    "icon_dark": "1password/icon_dark.png",
+    "logo_light": "1password/logo_light.png",
+    "logo_dark": "1password/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "bitwarden",
+    "category": "security",
+    "name": "Bitwarden",
+    "homepage": "https://bitwarden.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/bitwarden.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "bitwarden/icon_light.svg",
+    "icon_dark": "bitwarden/icon_dark.svg",
+    "logo_light": "bitwarden/logo_light.svg",
+    "logo_dark": "bitwarden/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "cloudflare-access",
+    "category": "security",
+    "name": "Cloudflare Access",
+    "homepage": "https://www.cloudflare.com/zero-trust/products/access/",
+    "source": "manual",
+    "icon_light": "cloudflare-access/icon_light.svg",
+    "icon_dark": "cloudflare-access/icon_dark.svg",
+    "logo_light": "cloudflare-access/logo_light.png",
+    "logo_dark": "cloudflare-access/logo_dark.png",
+    "variants": [
+      "icon_light",
+      "logo_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "fortimail",
+    "category": "security",
+    "name": "FortiMail",
+    "homepage": "https://www.fortinet.com/products/email-security",
+    "source": "manual",
+    "icon_light": "fortimail/icon_light.svg",
+    "icon_dark": "fortimail/icon_dark.svg",
+    "logo_light": "fortimail/logo_light.svg",
+    "logo_dark": "fortimail/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "gitguardian",
+    "category": "security",
+    "name": "GitGuardian",
+    "homepage": "https://www.gitguardian.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "gitguardian/icon_light.png",
+    "icon_dark": "gitguardian/icon_dark.png",
+    "logo_light": "gitguardian/logo_light.png",
+    "logo_dark": "gitguardian/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "hashicorp-vault",
+    "category": "security",
+    "name": "HashiCorp Vault",
+    "homepage": "https://developer.hashicorp.com/vault",
+    "source": "manual",
+    "icon_light": "hashicorp-vault/icon_light.svg",
+    "icon_dark": "hashicorp-vault/icon_dark.svg",
+    "logo_light": "hashicorp-vault/logo_light.svg",
+    "logo_dark": "hashicorp-vault/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "infisical",
+    "category": "security",
+    "name": "Infisical",
+    "homepage": "https://infisical.com/",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/infisical.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "infisical/icon_light.svg",
+    "icon_dark": "infisical/icon_dark.svg",
+    "logo_light": "infisical/logo_light.svg",
+    "logo_dark": "infisical/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "knocknoc",
+    "category": "security",
+    "name": "Knocknoc",
+    "homepage": "https://knocknoc.io/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "knocknoc/icon_light.svg",
+    "icon_dark": "knocknoc/icon_dark.svg",
+    "logo_light": "knocknoc/logo_light.svg",
+    "logo_dark": "knocknoc/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "knowbe4",
+    "category": "security",
+    "name": "KnowBe4",
+    "homepage": "https://knowbe4.com/",
+    "source": "manual",
+    "icon_light": "knowbe4/icon_light.svg",
+    "icon_dark": "knowbe4/icon_dark.svg",
+    "logo_light": "knowbe4/logo_light.svg",
+    "logo_dark": "knowbe4/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "logo_light",
+      "logo_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "macmon-nac",
+    "category": "security",
+    "name": "macmon NAC",
+    "homepage": "",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/macmon.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "macmon-nac/icon_light.svg",
+    "icon_dark": "macmon-nac/icon_dark.svg",
+    "logo_light": "macmon-nac/logo_light.svg",
+    "logo_dark": "macmon-nac/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "push-security",
+    "category": "security",
+    "name": "Push Security",
+    "homepage": "https://pushsecurity.com/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "push-security/icon_light.svg",
+    "icon_dark": "push-security/icon_dark.svg",
+    "logo_light": "push-security/logo_light.svg",
+    "logo_dark": "push-security/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "semgrep",
+    "category": "security",
+    "name": "Semgrep",
+    "homepage": "https://semgrep.dev",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "semgrep/icon_light.svg",
+    "icon_dark": "semgrep/icon_dark.svg",
+    "logo_light": "semgrep/logo_light.svg",
+    "logo_dark": "semgrep/logo_dark.svg",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "skyhigh",
+    "category": "security",
+    "name": "Skyhigh Security",
+    "homepage": "https://www.skyhighsecurity.com/products/security-service-edge.html",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "skyhigh/icon_light.png",
+    "icon_dark": "skyhigh/icon_dark.png",
+    "logo_light": "skyhigh/logo_light.png",
+    "logo_dark": "skyhigh/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "vaultwarden",
+    "category": "security",
+    "name": "Vaultwarden",
+    "homepage": "https://github.com/dani-garcia/vaultwarden",
+    "source": "dashboard-icons",
+    "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/vaultwarden.svg",
+    "license": "Apache-2.0 (collection); trademark of owner",
+    "icon_light": "vaultwarden/icon_light.svg",
+    "icon_dark": "vaultwarden/icon_dark.svg",
+    "logo_light": "vaultwarden/logo_light.svg",
+    "logo_dark": "vaultwarden/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
+    "slug": "xcreds",
+    "category": "security",
+    "name": "XCreds",
+    "homepage": "https://twocanoes.com/products/mac/xcreds/",
+    "source": "vendor-favicon",
+    "license": "unlicensed; trademark of owner",
+    "icon_light": "xcreds/icon_light.png",
+    "icon_dark": "xcreds/icon_dark.png",
+    "logo_light": "xcreds/logo_light.png",
+    "logo_dark": "xcreds/logo_dark.png",
+    "variants": [
+      "icon_light"
+    ],
+    "issues": ""
+  }
+]
