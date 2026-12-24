@@ -19,7 +19,7 @@ All four files always exist. Gaps are filled the way the Home Assistant server d
 - `logo_light` falls back to `icon_light`.
 - `logo_dark` falls back to `logo_light` if there is a real logo, otherwise to `icon_dark`.
 
-The `variants` column in `manifest.csv` lists which files are real rather than fallback copies.
+The `variants` field in `manifest.json` lists which files are real rather than fallback copies. The `invert` field is `true` for mostly dark icons without a real `icon_dark`: invert `icon_light` on dark backgrounds, for example with `filter: invert(1) hue-rotate(180deg)`.
 
 `icons/` is generated output: `fetch.py` deletes and rebuilds it on every run. Don't edit it by hand.
 
@@ -33,17 +33,18 @@ These follow Home Assistant's [image specification](https://github.com/home-assi
 - **PNG compression:** PNGs are saved compressed. They aren't interlaced, because Pillow can't write interlaced PNGs.
 - **SVG icons:** the viewBox is made square with the content centered. SVGs aren't trimmed, because that needs a renderer.
 - **Wide sources:** an icon source more than 1.25× wider than tall (such as proftpd) is also used as the logo, and the icon is a square-padded copy of it.
-- **Flagged, not fixed:** missing transparency, and rasters upscaled more than 1.5×. They appear in the `issues` column, in red in `index.html`, and in the `fetch.py` output. These need better source images.
+- **Flagged, not fixed:** missing transparency, and rasters upscaled more than 1.5×. They appear in the `issues` field, in red in `index.html`, and in the `fetch.py` output. These need better source images.
 
 ## Files
 
-- **`fetch.py`:** run it with `uv run fetch.py` (it pulls in Pillow). It downloads into the cache `src/raw/<slug>/{icon_light,icon_dark}.<ext>`, skipping anything already cached, then builds `icons/`, `manifest.csv` and `index.html`.
+- **`fetch.py`:** run it with `uv run fetch.py` (it pulls in Pillow). It downloads into the cache `src/raw/<slug>/{icon_light,icon_dark}.<ext>`, skipping anything already cached, then builds `icons/`, `manifest.json` and `index.html`.
   - To fetch an icon again, delete its folder under `src/raw/`.
   - Wrong collection matches go in `OVERRIDES`.
-  - Dashboard Icons entries whose light and dark variants are labelled backwards go in `SWAPPED`.
+  - Dashboard Icons entries whose light and dark variants are labelled backwards go in `manual/`, the right way round.
+  - Mostly dark icons without a dark variant go in `INVERT`, which sets the `invert` field.
   - `uv run fetch.py --validate [slug ...]` checks `manual/` (CI runs it on every PR for the slugs it touches). It fails on an unknown slug or file name, a PNG without transparency or with a baked-in checkerboard, and a raster upscaled more than 1.5×. Slugs in `ACCEPTED` only warn. It warns when a dark variant or a logo is missing.
 - **`manual/<slug>/`:** your own `icon_light`, `icon_dark`, `logo_light` and `logo_dark` files. A manual `icon_light` replaces everything fetched for that slug. A manual `logo_light` on its own is added on top of the fetched icon. Guides that share a brand are symlinked folders, as in the Home Assistant repo (for example `ghes -> ghec`, `aws-alb -> aws`); `icons/` always gets real copies.
-- **`manifest.csv`:** for each slug, the source, the file for each role, `variants`, `issues`, original URL, license, brand guidelines URL and brand hex.
+- **`manifest.json`:** for each slug, the source, the file for each role, `variants`, `invert`, `issues`, original URL, license, brand guidelines URL and brand hex.
 - **`integrations.tsv`:** slug, category, name and homepage, taken from the docs.
 - **`misc/`:** icons from the old flat layout that aren't integrations, kept as-is. `fetch.py` doesn't touch them.
 - **`_redirects`:** Netlify redirects from the old flat file names to `icons/<slug>/` or `misc/`.
@@ -53,7 +54,7 @@ These follow Home Assistant's [image specification](https://github.com/home-assi
 
 | Source | Count | Format | License of the collection |
 |---|---|---|---|
-| `manual/` (hand-picked, copied from `icons-temp`; wins over everything else) | 43 | mixed | none |
-| [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) (dark variants included where the collection has them) | 157 | color SVG (PNG for some) | Apache-2.0 |
+| `manual/` (hand-picked, copied from `icons-temp`; wins over everything else) | 67 | mixed | none |
+| [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) (dark variants included where the collection has them) | 161 | color SVG (PNG for some) | Apache-2.0 |
 | [Simple Icons](https://simpleicons.org) | 9 | one-color SVG, filled with the brand hex | CC0-1.0 |
-| Vendor favicon (the site's `<link rel=icon>`, then `/favicon.ico`, then Google's s2 favicon service) | 56 | mixed | none, taken from the vendor directly |
+| Vendor favicon (the site's `<link rel=icon>`, then `/favicon.ico`, then Google's s2 favicon service) | 27 | mixed | none, taken from the vendor directly |

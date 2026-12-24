@@ -11,7 +11,6 @@ Home Assistant brands rules (https://github.com/home-assistant/brands#image-spec
 Run: uv run fetch.py
 """
 
-import csv
 import io
 import json
 import re
@@ -46,8 +45,13 @@ OVERRIDES = {
 }
 # reviewed and fine despite their flagged issues: kept out of the "issues" group of index.html
 ACCEPTED = {"absorb-lms", "engomo", "meshcentral", "phpipam", "pingone"}
-# DI metadata labels these variants backwards: its "dark" one is light-coloured
-SWAPPED = {"anthropic", "linear", "opencloud", "portainer"}
+# mostly dark icons without a dark variant: consumers should invert them (keeping the hue) on dark backgrounds
+INVERT = {
+    "amazon-business", "appsmith", "buildbuddy", "claude-code", "cursor", "datadog", "excalidash", "filex",
+    "glitchtip", "hoop.dev", "jfrog-artifactory", "linkwarden", "mailcow-logs-viewer", "mattermost", "memos",
+    "notion", "omnissa-workspace-one-access", "ovhcloud", "owncloud", "paperless-ng", "paperless-ngx",
+    "personio", "placetel", "powerdns-admin", "qnap-nas", "tandoor", "truecommand", "zendesk",
+}
 SI_CDN = "https://cdn.jsdelivr.net/npm/simple-icons@16.40.0/icons"
 UA = {"User-Agent": "Mozilla/5.0 (icon-fetch)"}
 
@@ -199,7 +203,10 @@ def build(row: dict) -> None:
             shutil.copy(out / files[fallback], out / name)
             files[role] = name
     row |= {role: f"{slug}/{files[role]}" for role in ROLES}
-    row |= {"variants": " ".join(real), "issues": "; ".join(dict.fromkeys(issues))}
+    row |= {"variants": real, "issues": "; ".join(dict.fromkeys(issues))}
+    if slug in INVERT:
+        assert "icon_dark" not in real, f"{slug}: has a real icon_dark, remove it from INVERT"
+        row["invert"] = True
 
 
 def check() -> None:
@@ -259,8 +266,6 @@ def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
     if di_hit and (di_hit in di_svg or di_hit in di_png or di_hit in OVERRIDES.values()):
         # DI "colors": "dark" = dark-coloured variant (for light bg), "light" = light-coloured (for dark bg)
         colors = di_meta.get(di_hit, {}).get("colors", {})
-        if slug in SWAPPED:
-            colors = {"dark": colors["light"], "light": colors["dark"]}
         di_hit = colors.get("dark", di_hit)
         if (dark_hit := colors.get("light")) and dark_hit != di_hit and not find(raw, "icon_dark"):
             dext = "svg" if dark_hit in di_svg else "png"
@@ -333,12 +338,7 @@ def main():
         rows.append(row)
     check()
 
-    cols = ["slug", "name", "category", "homepage", "source", *ROLES, "variants", "issues",
-            "url", "license", "guidelines", "brand_hex", "error"]
-    with open(ROOT / "manifest.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, cols)
-        w.writeheader()
-        w.writerows(rows)
+    (ROOT / "manifest.json").write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n")
 
     html = [
         "<html><head><meta charset=utf-8><title>Integration icons</title><style>",
@@ -353,7 +353,7 @@ def main():
         "<span class=x>red</span> = quality issue. Hover a name for its source and issues.</p>",
     ]
     def tier(r: dict) -> str:
-        real = r.get("variants", "").split()
+        real = r.get("variants", [])
         if not real:
             return "missing"
         if r.get("issues") and r["slug"] not in ACCEPTED:
@@ -368,7 +368,7 @@ def main():
             if r.get("icon_light"):
                 img = (f"<span class=l><img class=i src='icons/{r['icon_light']}'><img class=o src='icons/{r['logo_light']}'></span>"
                        f"<span class=d><img class=i src='icons/{r['icon_dark']}'><img class=o src='icons/{r['logo_dark']}'></span>")
-            real = r.get("variants", "").split()
+            real = r.get("variants", [])
             marks = ("D" if "icon_dark" in real else "") + ("L" if "logo_light" in real else "")
             title = "; ".join(filter(None, [r["source"], r.get("issues"), r.get("error")]))
             cls = " class=x" if tier(r) == "issues" else ""
