@@ -99,8 +99,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "fluxer",
@@ -237,8 +236,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "mailcow",
@@ -307,8 +305,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "mautic",
@@ -342,8 +339,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "mobilizon",
@@ -461,8 +457,7 @@
       "icon_light",
       "logo_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "placetel",
@@ -478,8 +473,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "plane",
@@ -850,8 +844,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "wasabi",
@@ -902,8 +895,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "homarr",
@@ -938,8 +930,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "organizr",
@@ -972,8 +963,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "claude-code",
@@ -988,8 +978,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "coder",
@@ -1045,8 +1034,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "engomo",
@@ -1390,8 +1378,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "appflowy",
@@ -1561,8 +1548,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "outline",
@@ -1597,8 +1583,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "paperless-ngx",
@@ -1615,8 +1600,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "papra",
@@ -1683,8 +1667,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "wiki-js",
@@ -2079,8 +2062,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "keycloak",
@@ -2268,8 +2250,7 @@
       "icon_light",
       "logo_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "proftpd",
@@ -2302,8 +2283,7 @@
       "icon_light",
       "logo_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "rabbitmq",
@@ -2453,8 +2433,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "veeam-backup-replication",
@@ -2516,8 +2495,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "zot",
@@ -2922,8 +2900,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "ezbookkeeping",
@@ -3096,8 +3073,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "dozzle",
@@ -3166,8 +3142,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "gotify",
@@ -3632,8 +3607,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "netbird",
@@ -3856,8 +3830,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "atlassian",
@@ -4102,8 +4075,7 @@
     "variants": [
       "icon_light"
     ],
-    "issues": "",
-    "invert": true
+    "issues": ""
   },
   {
     "slug": "pingone",
