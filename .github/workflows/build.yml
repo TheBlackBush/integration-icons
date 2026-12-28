@@ -1,0 +1,78 @@
+name: build
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "manual/**"
+  push:
+    branches: [main]
+    paths:
+      - "manual/**"
+      - "fetch.py"
+      - "src/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-pr:
+    if: github.event_name == 'pull_request_target'
+    runs-on: ubuntu-latest
+    steps:
+      # Always run fetch.py from the trusted base branch, never untrusted PR code.
+      - name: Checkout trusted build script
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.ref }}
+          path: .trusted
+      - name: Checkout PR branch
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.ref }}
+          path: pr
+      - uses: astral-sh/setup-uv@v6
+      - name: Validate manual icons
+        run: uv run .trusted/fetch.py --root "$PWD/pr" --validate
+      - name: Build icons
+        run: uv run .trusted/fetch.py --root "$PWD/pr"
+      - name: Push bot commit to PR
+        run: |
+          cd pr
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add icons _redirects manifest.json index.html
+          if git diff --cached --quiet; then
+            echo "no generated changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: rebuild icons"
+          if ! git push; then
+            echo "::warning::Could not push generated files to the PR branch (fork may have 'Allow edits by maintainers' disabled). Generated files will be rebuilt automatically after merge."
+          fi
+
+  build-main:
+    if: github.event_name != 'pull_request_target'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Build icons
+        run: uv run fetch.py
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add icons _redirects manifest.json index.html
+          if git diff --cached --quiet; then
+            echo "no generated changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: rebuild icons"
+          git push

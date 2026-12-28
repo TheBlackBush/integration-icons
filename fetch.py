@@ -4,11 +4,14 @@
 # ///
 """Fetch and build an icon set for every authentik integration.
 
-Fetch: Dashboard Icons (color SVG) -> Simple Icons (mono SVG, tinted with brand hex) -> vendor
-favicon, cached in src/raw/<slug>/{icon_light,icon_dark}.<ext> (skipped when already cached).
-Build: manual/<slug>/ wins over the cache. icons/ is rebuilt from scratch every run, following the
-Home Assistant brands rules (https://github.com/home-assistant/brands#image-specification).
-Run: uv run fetch.py
+Build: manual/<slug>/ wins over cached upstream fetches in src/raw/<slug>/. icons/, _redirects,
+manifest.json, and index.html are generated from manual/ + src/raw/, following the Home Assistant
+brands rules (https://github.com/home-assistant/brands#image-specification).
+Run:
+  uv run fetch.py [--root <dir>]                       # build icons/, _redirects, manifest.json, index.html
+  uv run fetch.py [--root <dir>] --validate [slug ...] # validate manual/<slug>/ entries
+  uv run fetch.py [--root <dir>] --check               # dry-run build check without modifying files
+  uv run fetch.py [--root <dir>] --sync <guides_dir>   # fetch missing icons for guides in authentik/website/integrations
 """
 
 import io
@@ -16,6 +19,7 @@ import json
 import re
 import shutil
 import sys
+import tempfile
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -23,11 +27,9 @@ from urllib.parse import urljoin
 
 from PIL import Image, ImageChops
 
-ROOT = Path(__file__).parent
-OUT = ROOT / "icons"
-RAW = ROOT / "src/raw"
-MANUAL = ROOT / "manual"
 ROLES = ["icon_light", "icon_dark", "logo_light", "logo_dark"]
+ALLOWED_EXTS = {".svg", ".png", ".webp", ".ico", ".jpg", ".jpeg"}
+SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
 WIDE = 1.25  # an icon source wider than this is also used as the logo
 UPSCALE = 1.5  # flag rasters blown up more than this to reach the HA sizes
 DI_CDN = "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main"  # jsDelivr 403s: repo > 50MB
@@ -106,7 +108,7 @@ def favicon(home: str) -> tuple[bytes, str, str] | None:
 
 
 def find(folder: Path, role: str) -> Path | None:
-    return next(folder.glob(f"{role}.*"), None)
+    return next(folder.glob(f"{role}.*"), None) if folder.is_dir() else None
 
 
 def checkerboard(im: Image.Image) -> bool:
@@ -120,10 +122,17 @@ def checkerboard(im: Image.Image) -> bool:
 def normalize(path: Path, role: str) -> tuple[bytes, str, float, list[str]]:
     """Apply the HA rules. Returns (data, ext, aspect ratio of the source, issues)."""
     data = path.read_bytes()
-    if b"<svg" in data[:1000]:
-        return normalize_svg(data.decode(), role)
-    im = Image.open(io.BytesIO(data))  # ICO: Pillow picks the largest size
-    im = im.convert("RGBA")
+    if path.suffix.lower() == ".svg" or b"<svg" in data[:1000]:
+        try:
+            text = data.decode("utf-8")
+        except UnicodeDecodeError:
+            return data, "svg", 1.0, ["invalid SVG: file is not valid UTF-8"]
+        return normalize_svg(text, role)
+    try:
+        im = Image.open(io.BytesIO(data))  # ICO: Pillow picks the largest size
+        im = im.convert("RGBA")
+    except Exception as e:
+        return data, "png", 1.0, [f"unreadable image: {e}"]
     issues = []
     opaque = im.getchannel("A").getextrema()[0] == 255
     bg = im.getpixel((0, 0)) if opaque else (0, 0, 0, 0)
@@ -152,14 +161,19 @@ def normalize(path: Path, role: str) -> tuple[bytes, str, float, list[str]]:
 
 def normalize_svg(text: str, role: str) -> tuple[bytes, str, float, list[str]]:
     """Icons get a square viewBox (content centered). SVGs aren't trimmed: that needs a renderer."""
-    tag = re.search(r"<svg\b[^>]*>", text).group(0)
+    match = re.search(r"<svg\b[^>]*>", text)
+    if not match:
+        return text.encode(), "svg", 1.0, ["invalid SVG: missing <svg> element"]
+    tag = match.group(0)
     attr = lambda n: (m := re.search(rf"\s{n}\s*=\s*[\"']([^\"']*)[\"']", tag)) and m.group(1)
     try:
         if vb := attr("viewBox"):
             x, y, w, h = map(float, re.split(r"[\s,]+", vb.strip()))
         else:
             x, y, w, h = 0, 0, float(attr("width").removesuffix("px")), float(attr("height").removesuffix("px"))
-    except (TypeError, ValueError):
+        if w <= 0 or h <= 0:
+            raise ValueError("non-positive dimensions")
+    except (AttributeError, TypeError, ValueError):
         return text.encode(), "svg", 1.0, ["svg without usable viewBox"]
     aspect = w / h
     if role.startswith("icon") and w != h:
@@ -187,25 +201,46 @@ def invert(data: bytes, ext: str) -> bytes:
             f'style="filter:invert(1) hue-rotate(180deg)">{svg.strip()}</svg>\n').encode()
 
 
-def build(row: dict) -> None:
-    """Write icons/<slug>/<role>.<ext> for all four roles, filling gaps like HA's server does."""
+def same_png(existing: Path, new_data: bytes) -> bool:
+    """True when an existing PNG decodes to the exact same pixels, avoiding cross-platform zlib churn."""
+    if not existing.is_file():
+        return False
+    try:
+        a = Image.open(existing).convert("RGBA")
+        b = Image.open(io.BytesIO(new_data)).convert("RGBA")
+        return a.size == b.size and a.tobytes() == b.tobytes()
+    except Exception:
+        return False
+
+
+def write_asset(target: Path, data: bytes) -> None:
+    if target.suffix == ".png" and same_png(target, data):
+        return
+    if target.is_file() and target.read_bytes() == data:
+        return
+    target.write_bytes(data)
+
+
+def build(root: Path, row: dict, out_root: Path) -> None:
+    """Write <out_root>/<slug>/<role>.<ext> for all four roles, filling gaps like HA's server does."""
     slug = row["slug"]
-    src = {role: find(MANUAL / slug, role) for role in ROLES}
+    manual_dir, raw_dir = root / "manual" / slug, root / "src/raw" / slug
+    src = {role: find(manual_dir, role) for role in ROLES}
     if not src["icon_light"]:
-        src["icon_light"], src["icon_dark"] = find(RAW / slug, "icon_light"), find(RAW / slug, "icon_dark")
+        src["icon_light"], src["icon_dark"] = find(raw_dir, "icon_light"), find(raw_dir, "icon_dark")
     else:
         row["source"] = "manual"
     if not (src["icon_light"] or src["logo_light"]):
         return
-    out = OUT / slug
-    out.mkdir(parents=True, exist_ok=True)  # a slug can be listed under two categories
+    out = out_root / slug
+    out.mkdir(parents=True, exist_ok=True)
     files, issues, real = {}, [], []
     has_logo = bool(src["logo_light"] or src["logo_dark"])  # a real logo: never derive one from a wide icon
     for role in ROLES:
         if not src[role]:
             continue
         data, ext, aspect, problems = normalize(src[role], role)
-        (out / f"{role}.{ext}").write_bytes(data)
+        write_asset(out / f"{role}.{ext}", data)
         files[role] = f"{role}.{ext}"
         real.append(role)
         issues += problems
@@ -220,16 +255,21 @@ def build(row: dict) -> None:
             ext = Path(files[fallback]).suffix
             data = (out / files[fallback]).read_bytes()
             files[role] = role + ext
-            (out / files[role]).write_bytes(invert(data, ext) if role == "icon_dark" and slug in INVERT else data)
+            write_asset(out / files[role], invert(data, ext) if role == "icon_dark" and slug in INVERT else data)
+    # Remove any stale files with a different extension (e.g., png replaced by svg)
+    expected = set(files.values())
+    for f in out.iterdir():
+        if f.name not in expected:
+            f.unlink()
     row |= {role: f"{slug}/{files[role]}" for role in ROLES}
     row |= {"variants": real, "issues": "; ".join(dict.fromkeys(issues))}
     if slug in INVERT:
         assert "icon_dark" not in real, f"{slug}: has a real icon_dark, remove it from INVERT"
 
 
-def check() -> None:
+def check(out_root: Path) -> None:
     """Self-check of the build output against the layout and HA size rules."""
-    for folder in OUT.iterdir():
+    for folder in out_root.iterdir():
         files = sorted(f.stem for f in folder.iterdir())
         assert files == sorted(ROLES), f"{folder.name}: {files}"
         for f in folder.iterdir():
@@ -240,31 +280,54 @@ def check() -> None:
                 assert ok, f"{f}: {w}x{h}"
 
 
-def write_rewrites() -> None:
+def write_rewrites(root: Path) -> None:
     """Serve icons/<slug>/icon_<theme> without an extension: SVG, except for the slugs that only have a PNG."""
-    pngs = sorted(f.relative_to(ROOT).with_suffix("") for f in OUT.glob("*/icon_*.png"))
+    out = root / "icons"
+    pngs = sorted(f.relative_to(root).with_suffix("") for f in out.glob("*/icon_*.png"))
     rules = [f"/{path}  /{path}.png 200" for path in pngs]
     rules += [f"/icons/:slug/{role}  /icons/:slug/{role}.svg 200" for role in ROLES[:2]]  # first match wins
-    path = ROOT / "_redirects"
+    path = root / "_redirects"
     manual = path.read_text().split(REWRITES)[0].rstrip()
     path.write_text("\n".join([manual, "", REWRITES, *rules]) + "\n")
 
 
-def validate(slugs: list[str]) -> int:
+def validate(root: Path, slugs: list[str]) -> int:
     """CI check of manual/<slug>/ (all slugs if none given): errors fail, gaps only warn."""
-    known = {line.split("\t")[0] for line in (ROOT / "integrations.tsv").read_text().splitlines()}
+    manual_root, raw_root = root / "manual", root / "src/raw"
     errors = 0
-    for slug in slugs or sorted(d.name for d in MANUAL.iterdir() if d.is_dir()):
-        folder = MANUAL / slug
+    targets = slugs or sorted(d.name for d in manual_root.iterdir() if d.is_dir() or d.is_symlink())
+    for slug in targets:
+        folder = manual_root / slug
+        if folder.is_symlink() and not folder.exists():
+            print(f"::error file={folder.relative_to(root)}::{slug}: broken symlink")
+            errors += 1
+            continue
         if not folder.is_dir():
             continue  # folder deleted in this change
-        problems = [] if slug in known else [(folder, "error", "slug not in integrations.tsv")]
+        problems = []
+        if not SLUG_RE.match(slug):
+            problems.append((folder, "error", "invalid slug: use lowercase letters, digits, hyphens, underscores, or dots"))
+        seen_roles: set[str] = set()
+        valid_files = 0
         for f in sorted(folder.iterdir()):
             if f.stem not in ROLES:
-                problems.append((f, "error", f"unknown file: name it one of {', '.join(ROLES)}"))
+                problems.append((f, "error", f"unknown file '{f.name}': name it one of {', '.join(ROLES)} (for example, icon_light.svg)"))
                 continue
+            if f.suffix.lower() not in ALLOWED_EXTS:
+                problems.append((f, "error", f"unsupported format '{f.suffix}': use .svg or .png"))
+                continue
+            if f.stem in seen_roles:
+                problems.append((f, "error", f"duplicate files for {f.stem}: keep only one"))
+                continue
+            seen_roles.add(f.stem)
+            valid_files += 1
             level = "warning" if slug in ACCEPTED else "error"
             problems += [(f, level, issue) for issue in normalize(f, f.stem)[3]]
+        has_raw_icon = bool(find(raw_root / slug, "icon_light"))
+        if not valid_files:
+            problems.append((folder, "error", "folder has no valid icon files: add icon_light.svg or icon_light.png"))
+        elif not has_raw_icon and not (find(folder, "icon_light") or find(folder, "logo_light")):
+            problems.append((folder, "error", "add icon_light.svg or icon_light.png"))
         has_logo = find(folder, "logo_light")
         for role, what in [("icon_dark", "no icon_dark, icon_light is used on dark backgrounds"),
                            ("logo_light", "no logo_light, the brand logo falls back to icon_light"),
@@ -272,19 +335,37 @@ def validate(slugs: list[str]) -> int:
             if not find(folder, role) and (role != "logo_dark" or has_logo):
                 problems.append((folder, "warning", what))
         for path, level, msg in problems:
-            print(f"::{level} file={path.relative_to(ROOT)}::{slug}: {msg}")
+            print(f"::{level} file={path.relative_to(root)}::{slug}: {msg}")
             errors += level == "error"
     print(f"{errors} error(s)")
     return 1 if errors else 0
 
 
-def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
-    """Download the icon (and DI dark variant) into src/raw/<slug>/ unless already there."""
-    slug, home = row["slug"], row["homepage"]
-    raw = RAW / slug
-    raw.mkdir(parents=True, exist_ok=True)
+def load_catalogs(root: Path):
+    di_tree = json.loads((root / "src/di-tree.json").read_text())
+    di_meta = json.loads((root / "src/di-metadata.json").read_text())
+    di_svg = {n[:-4] for n in di_tree["svg"]}
+    di_png = {n[:-4] for n in di_tree["png"]}
+    di = {}
+    for name in di_meta:
+        for key in [name, *di_meta[name].get("aliases", [])]:
+            di.setdefault(norm(key), name)
+    si_data = json.loads((root / "src/simple-icons.json").read_text())
+    si = {}
+    for icon in si_data if isinstance(si_data, list) else si_data["icons"]:
+        for key in [icon["slug"], icon["title"]]:
+            si.setdefault(norm(key), icon)
+    return di, di_svg, di_png, di_meta, si
+
+
+def resolve_upstream(root: Path, row: dict, di, di_svg, di_png, di_meta, si, *, download: bool) -> None:
+    """Populate upstream source metadata and optionally download into src/raw/<slug>/ if missing."""
+    slug, home = row["slug"], row.get("homepage", "")
+    raw = root / "src/raw" / slug
     existing = find(raw, "icon_light")
-    keys = [norm(slug), norm(row["name"])]
+    keys = [norm(slug)]
+    if row.get("name"):
+        keys.append(norm(row["name"]))
     di_hit = next((di[k] for k in keys if k in di), None)
     si_hit = next((si[k] for k in keys if k in si), None)
     if (o := OVERRIDES.get(slug)) and o.startswith("si:"):
@@ -295,19 +376,21 @@ def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
         # DI "colors": "dark" = dark-coloured variant (for light bg), "light" = light-coloured (for dark bg)
         colors = di_meta.get(di_hit, {}).get("colors", {})
         di_hit = colors.get("dark", di_hit)
-        if (dark_hit := colors.get("light")) and dark_hit != di_hit and not find(raw, "icon_dark"):
-            dext = "svg" if dark_hit in di_svg else "png"
-            (raw / f"icon_dark.{dext}").write_bytes(get(f"{DI_CDN}/{dext}/{dark_hit}.{dext}")[0])
         ext = "svg" if di_hit in di_svg else "png"
         url = f"{DI_CDN}/{ext}/{di_hit}.{ext}"
         row |= {"source": "dashboard-icons", "url": url, "license": "Apache-2.0 (collection); trademark of owner"}
-        if not existing:
-            try:
-                data = get(url)[0]
-            except Exception:  # tree.json sometimes lists an svg that isn't there
-                ext, row["url"] = "png", f"{DI_CDN}/png/{di_hit}.png"
-                data = get(row["url"])[0]
-            (raw / f"icon_light.{ext}").write_bytes(data)
+        if download:
+            raw.mkdir(parents=True, exist_ok=True)
+            if (dark_hit := colors.get("light")) and dark_hit != di_hit and not find(raw, "icon_dark"):
+                dext = "svg" if dark_hit in di_svg else "png"
+                (raw / f"icon_dark.{dext}").write_bytes(get(f"{DI_CDN}/{dext}/{dark_hit}.{dext}")[0])
+            if not existing:
+                try:
+                    data = get(url)[0]
+                except Exception:  # tree.json sometimes lists an svg that isn't there
+                    ext, row["url"] = "png", f"{DI_CDN}/png/{di_hit}.png"
+                    data = get(row["url"])[0]
+                (raw / f"icon_light.{ext}").write_bytes(data)
     elif si_hit:
         lic = si_hit.get("license", {}).get("type", "CC0-1.0")
         row |= {
@@ -317,57 +400,91 @@ def fetch(row: dict, di, di_svg, di_png, di_meta, si) -> None:
             "guidelines": si_hit.get("guidelines", ""),
             "brand_hex": si_hit["hex"],
         }
-        if not existing:
+        if download and not existing:
+            raw.mkdir(parents=True, exist_ok=True)
             data = get(row["url"])[0].replace(b"<svg ", f'<svg fill="#{si_hit["hex"]}" '.encode(), 1)
             (raw / "icon_light.svg").write_bytes(data)
-    elif home:
+    elif existing or (download and home):
         row |= {"source": "vendor-favicon", "license": "unlicensed; trademark of owner"}
-        if not existing:
+        if download and not existing:
+            raw.mkdir(parents=True, exist_ok=True)
             if not (hit := favicon(home)):
                 raise RuntimeError("no favicon found")
             data, ext, row["url"] = hit
             (raw / f"icon_light.{ext}").write_bytes(data)
-    else:
+    elif download:
         raise RuntimeError("no match and no homepage")
 
 
-def main():
-    di_tree = json.loads((ROOT / "src/di-tree.json").read_text())
-    di_meta = json.loads((ROOT / "src/di-metadata.json").read_text())
-    di_svg = {n[:-4] for n in di_tree["svg"]}
-    di_png = {n[:-4] for n in di_tree["png"]}
-    di = {}
-    for name in di_meta:
-        for key in [name, *di_meta[name].get("aliases", [])]:
-            di.setdefault(norm(key), name)
-    si_data = json.loads((ROOT / "src/simple-icons.json").read_text())
-    si = {}
-    for icon in si_data if isinstance(si_data, list) else si_data["icons"]:
-        for key in [icon["slug"], icon["title"]]:
-            si.setdefault(norm(key), icon)
-
-    shutil.rmtree(OUT, ignore_errors=True)
-    rows = []
-    for line in (ROOT / "integrations.tsv").read_text().splitlines():
-        slug, cat, name, home = (line.split("\t") + [""] * 4)[:4]
-        if seen := next((r for r in rows if r["slug"] == slug), None):  # one guide slug under two categories
-            seen["category"] += f" {cat}"
-            seen["homepage"] = seen["homepage"] or home
+def sync_guides(root: Path, guides_dir: Path) -> None:
+    """Fetch icons for any guide in <authentik>/website/integrations/ missing from manual/ and src/raw/."""
+    di, di_svg, di_png, di_meta, si = load_catalogs(root)
+    manual_root, raw_root = root / "manual", root / "src/raw"
+    seen: set[str] = set()
+    for p in sorted(guides_dir.glob("*/*/index.mdx")):
+        cat, slug = p.parent.parent.name, p.parent.name
+        if cat in ("node_modules", "template") or slug in seen:
             continue
-        row = {"slug": slug, "category": cat, "name": name, "homepage": home}
-        if not find(MANUAL / slug, "icon_light"):
-            try:
-                fetch(row, di, di_svg, di_png, di_meta, si)
-            except Exception as e:
-                row["error"] = str(e)
-        build(row)
-        row.setdefault("source", "MISSING")
-        print(f"{row['source']:16} {slug} {row.get('issues', '')}")
-        rows.append(row)
-    check()
-    write_rewrites()
+        seen.add(slug)
+        if find(manual_root / slug, "icon_light") or find(raw_root / slug, "icon_light"):
+            continue
+        src = p.read_text(encoding="utf-8")
+        m_lbl = re.search(r"^sidebar_label:\s*(.+)$", src, re.M) or re.search(r"^title:\s*(.+)$", src, re.M)
+        m_web = re.search(r"^>\s*--\s*(https?://\S+)", src, re.M)
+        row = {
+            "slug": slug,
+            "name": m_lbl.group(1).strip().strip("\"\'") if m_lbl else slug,
+            "homepage": m_web.group(1) if m_web else "",
+        }
+        try:
+            resolve_upstream(root, row, di, di_svg, di_png, di_meta, si, download=True)
+            print(f"synced {row.get('source', '?'):16} {slug}")
+        except Exception as e:
+            print(f"failed                   {slug}: {e}", file=sys.stderr)
 
-    (ROOT / "manifest.json").write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n")
+
+def main(root: Path, dry_run: bool = False) -> None:
+    di, di_svg, di_png, di_meta, si = load_catalogs(root)
+    manual_root, raw_root, out_dir = root / "manual", root / "src/raw", root / "icons"
+
+    slugs = sorted(
+        {d.name for d in manual_root.iterdir() if d.is_dir()}
+        | {d.name for d in raw_root.iterdir() if d.is_dir()}
+    )
+
+    tmp = tempfile.TemporaryDirectory() if dry_run else None
+    out_root = Path(tmp.name) if tmp else out_dir
+    out_root.mkdir(parents=True, exist_ok=True)
+    try:
+        rows = []
+        for slug in slugs:
+            row = {"slug": slug}
+            if not find(manual_root / slug, "icon_light"):
+                resolve_upstream(root, row, di, di_svg, di_png, di_meta, si, download=False)
+            build(root, row, out_root)
+            row.setdefault("source", "MISSING")
+            if not dry_run:
+                print(f"{row['source']:16} {slug} {row.get('issues', '')}")
+            rows.append(row)
+
+        # Remove stale slug directories from icons/ when not in dry-run mode
+        if not dry_run:
+            valid = set(slugs)
+            for folder in out_root.iterdir():
+                if folder.is_dir() and folder.name not in valid:
+                    shutil.rmtree(folder)
+
+        check(out_root)
+        if dry_run:
+            print(f"build check passed ({len(rows)} icons)")
+            return
+    finally:
+        if tmp:
+            tmp.cleanup()
+
+    write_rewrites(root)
+
+    (root / "manifest.json").write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n")
 
     html = [
         "<html><head><meta charset=utf-8><title>Integration icons</title><style>",
@@ -403,9 +520,21 @@ def main():
             cls = " class=x" if tier(r) == "issues" else ""
             html.append(f"<div class=c>{img}<br><span{cls} title='{title}'>{r['slug']}</span> <span class=v>{marks}</span></div>")
         html.append("</div>")
-    (ROOT / "index.html").write_text("\n".join(html) + "</body></html>\n")
-
+    (root / "index.html").write_text("\n".join(html) + "</body></html>\n")
 
 
 if __name__ == "__main__":
-    sys.exit(validate(sys.argv[2:])) if sys.argv[1:2] == ["--validate"] else main()
+    args = sys.argv[1:]
+    root = Path(__file__).parent
+    if len(args) >= 2 and args[0] == "--root":
+        root = Path(args[1]).resolve()
+        args = args[2:]
+    if args[:1] == ["--validate"]:
+        sys.exit(validate(root, args[1:]))
+    elif args[:1] == ["--check"]:
+        main(root, dry_run=True)
+    elif len(args) == 2 and args[0] == "--sync":
+        sync_guides(root, Path(args[1]).resolve())
+        main(root)
+    else:
+        main(root)
