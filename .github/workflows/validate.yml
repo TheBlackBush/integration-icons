@@ -16,6 +16,16 @@ jobs:
         with:
           fetch-depth: 0
       - uses: astral-sh/setup-uv@v6
+      - name: Reject direct edits to generated icons
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if git diff --name-only "$BASE"...HEAD -- icons | grep -q . && \
+             ! git diff --name-only "$BASE"...HEAD -- manual fetch.py src | grep -q .; then
+            echo "::error::icons/ is generated automatically. Place your source files in manual/<slug>/ instead. See https://docs.goauthentik.io/developer-docs/docs/writing-integration-guides/#add-an-integration-icon"
+            exit 1
+          fi
       # PRs check only the slugs they touch; pushes to main check all of manual/
       - name: Validate manual icons
         env:
@@ -27,3 +37,5 @@ jobs:
             [ -z "$slugs" ] && { echo "no changes under manual/"; exit 0; }
           fi
           uv run fetch.py --validate $slugs
+      - name: Verify build
+        run: uv run fetch.py --check
